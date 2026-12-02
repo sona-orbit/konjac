@@ -2,7 +2,7 @@
 
 Konjac Translate is an iPhone translator for travel and work. Put your iPhone between you and the other person, tap the mic and speak, and the translation appears on their half of the screen. It also has text translation, your own phrase cards and a translation keyboard for any chat app. Everything is translated on the device, so it works offline after you download the languages, with no account needed.
 
-[Website](https://sonaorbit.app/konjac/) · [App Store](https://apps.apple.com/app/id6827317482) · [Support](https://sonaorbit.app/konjac/support/) · [Privacy](https://sonaorbit.app/konjac/privacy/)
+[Website](https://sona-orbit.github.io/konjac/) · [App Store](https://apps.apple.com/app/id6827317482) · [Support](https://sona-orbit.github.io/konjac/support/) · [Privacy](https://sona-orbit.github.io/konjac/privacy/)
 
 ## Features
 
@@ -16,14 +16,14 @@ Konjac Translate is an iPhone translator for travel and work. Put your iPhone be
 
 ## Guides
 
-- [How to Use Face-to-Face Translation on iPhone](https://sonaorbit.app/konjac/blog/iphone-face-to-face-translation/)
-- [Write in Your Language, Reply in Theirs: How to Use an iPhone Translation Keyboard](https://sonaorbit.app/konjac/blog/iphone-translation-keyboard/)
-- [Offline Japanese Translation for Your iPhone Trip to Japan](https://sonaorbit.app/konjac/blog/japan-trip-offline-translation/)
-- [Offline Face-to-Face Translation Apps for iPhone Travel](https://sonaorbit.app/konjac/blog/offline-face-to-face-translation-apps/)
+- [How to Use Face-to-Face Translation on iPhone](https://sona-orbit.github.io/konjac/blog/iphone-face-to-face-translation/)
+- [Write in Your Language, Reply in Theirs: How to Use an iPhone Translation Keyboard](https://sona-orbit.github.io/konjac/blog/iphone-translation-keyboard/)
+- [Offline Japanese Translation for Your iPhone Trip to Japan](https://sona-orbit.github.io/konjac/blog/japan-trip-offline-translation/)
+- [Offline Face-to-Face Translation Apps for iPhone Travel](https://sona-orbit.github.io/konjac/blog/offline-face-to-face-translation-apps/)
 
 ## About this repository
 
-- Source of the Konjac Translate website, served by GitHub Pages at https://sonaorbit.app/konjac/
+- Source of the Konjac Translate website, served by GitHub Pages at https://sona-orbit.github.io/konjac/
 - Home, support and privacy pages in 20 languages (English at the root, others in their own folder).
 - Static HTML and CSS, no JavaScript, no build step on this repository.
 - Published by Sona Orbit. Issues and pull requests are turned off.
