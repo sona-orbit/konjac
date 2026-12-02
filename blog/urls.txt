@@ -1,4 +1,5 @@
 https://sonaorbit.app/konjac/blog/
+https://sonaorbit.app/konjac/blog/delete-iphone-translation-languages/
 https://sonaorbit.app/konjac/blog/iphone-face-to-face-translation/
 https://sonaorbit.app/konjac/blog/iphone-translation-keyboard/
 https://sonaorbit.app/konjac/blog/japan-trip-offline-translation/
@@ -6,6 +7,7 @@ https://sonaorbit.app/konjac/blog/keyboard-full-access/
 https://sonaorbit.app/konjac/blog/offline-face-to-face-translation-apps/
 https://sonaorbit.app/konjac/blog/translation-keyboard-privacy/
 https://sonaorbit.app/konjac/de/blog/
+https://sonaorbit.app/konjac/de/blog/delete-iphone-translation-languages/
 https://sonaorbit.app/konjac/de/blog/iphone-face-to-face-translation/
 https://sonaorbit.app/konjac/de/blog/iphone-translation-keyboard/
 https://sonaorbit.app/konjac/de/blog/japan-trip-offline-translation/
@@ -13,6 +15,7 @@ https://sonaorbit.app/konjac/de/blog/keyboard-full-access/
 https://sonaorbit.app/konjac/de/blog/offline-face-to-face-translation-apps/
 https://sonaorbit.app/konjac/de/blog/translation-keyboard-privacy/
 https://sonaorbit.app/konjac/es/blog/
+https://sonaorbit.app/konjac/es/blog/delete-iphone-translation-languages/
 https://sonaorbit.app/konjac/es/blog/iphone-face-to-face-translation/
 https://sonaorbit.app/konjac/es/blog/iphone-translation-keyboard/
 https://sonaorbit.app/konjac/es/blog/japan-trip-offline-translation/
@@ -20,6 +23,7 @@ https://sonaorbit.app/konjac/es/blog/keyboard-full-access/
 https://sonaorbit.app/konjac/es/blog/offline-face-to-face-translation-apps/
 https://sonaorbit.app/konjac/es/blog/translation-keyboard-privacy/
 https://sonaorbit.app/konjac/fr/blog/
+https://sonaorbit.app/konjac/fr/blog/delete-iphone-translation-languages/
 https://sonaorbit.app/konjac/fr/blog/iphone-face-to-face-translation/
 https://sonaorbit.app/konjac/fr/blog/iphone-translation-keyboard/
 https://sonaorbit.app/konjac/fr/blog/japan-trip-offline-translation/
@@ -27,6 +31,7 @@ https://sonaorbit.app/konjac/fr/blog/keyboard-full-access/
 https://sonaorbit.app/konjac/fr/blog/offline-face-to-face-translation-apps/
 https://sonaorbit.app/konjac/fr/blog/translation-keyboard-privacy/
 https://sonaorbit.app/konjac/pt-BR/blog/
+https://sonaorbit.app/konjac/pt-BR/blog/delete-iphone-translation-languages/
 https://sonaorbit.app/konjac/pt-BR/blog/iphone-face-to-face-translation/
 https://sonaorbit.app/konjac/pt-BR/blog/iphone-translation-keyboard/
 https://sonaorbit.app/konjac/pt-BR/blog/japan-trip-offline-translation/
@@ -34,6 +39,7 @@ https://sonaorbit.app/konjac/pt-BR/blog/keyboard-full-access/
 https://sonaorbit.app/konjac/pt-BR/blog/offline-face-to-face-translation-apps/
 https://sonaorbit.app/konjac/pt-BR/blog/translation-keyboard-privacy/
 https://sonaorbit.app/konjac/zh-Hans/blog/
+https://sonaorbit.app/konjac/zh-Hans/blog/delete-iphone-translation-languages/
 https://sonaorbit.app/konjac/zh-Hans/blog/iphone-face-to-face-translation/
 https://sonaorbit.app/konjac/zh-Hans/blog/iphone-translation-keyboard/
 https://sonaorbit.app/konjac/zh-Hans/blog/japan-trip-offline-translation/
@@ -41,6 +47,7 @@ https://sonaorbit.app/konjac/zh-Hans/blog/keyboard-full-access/
 https://sonaorbit.app/konjac/zh-Hans/blog/offline-face-to-face-translation-apps/
 https://sonaorbit.app/konjac/zh-Hans/blog/translation-keyboard-privacy/
 https://sonaorbit.app/konjac/zh-Hant/blog/
+https://sonaorbit.app/konjac/zh-Hant/blog/delete-iphone-translation-languages/
 https://sonaorbit.app/konjac/zh-Hant/blog/iphone-face-to-face-translation/
 https://sonaorbit.app/konjac/zh-Hant/blog/iphone-translation-keyboard/
 https://sonaorbit.app/konjac/zh-Hant/blog/japan-trip-offline-translation/

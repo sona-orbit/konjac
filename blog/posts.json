@@ -84,44 +84,44 @@
   }
  },
  {
-  "slug": "iphone-face-to-face-translation",
-  "date": "2026-11-20",
-  "run": "/Users/johnkeng/Works/自製 Apple APP/官網SEO/部落格/konjac/runs/2026-11-20-iphone-face-to-face-translation",
+  "slug": "delete-iphone-translation-languages",
+  "date": "2026-12-03",
+  "run": "/Users/johnkeng/Works/自製 Apple APP/官網SEO/部落格/konjac/runs/2026-12-03-delete-iphone-translation-languages",
   "langs": {
    "zh-Hant": {
-    "title": "iPhone 面對面翻譯怎麼用？手機擺法、輪流說話與吵雜時的做法",
-    "desc": "iPhone 面對面翻譯一步步教：手機怎麼擺、誰先說、怎麼輪流，以及店裡太吵、對方講太快時怎麼辦。附 iPhone 內建翻譯、Google 翻譯與翻譯蒟蒻的開法。",
-    "hero_alt": "小獨角獸和飯店櫃檯人員隔著櫃檯，手機平放在兩人中間，雙方都低頭看著自己那一側的畫面"
+    "title": "iPhone 翻譯語言包怎麼刪除？語音包、翻譯包分開刪，沒 Wi‑Fi 怎麼下載",
+    "desc": "離線翻譯的語言包分兩種：語音包可以在翻譯蒟蒻裡直接刪，翻譯語言包由 iOS 保管，要到 iPhone「設定」刪。這篇寫兩種怎麼刪、刪了會怎樣，以及沒有 Wi‑Fi 時下載語音包會發生什麼事。",
+    "hero_alt": "小獨角獸坐在一堆小箱子旁邊整理，把用不到的箱子放到一邊，手機放在旁邊"
    },
    "zh-Hans": {
-    "title": "iPhone 面对面翻译怎么用？手机摆法、轮流说话与吵杂时的做法",
-    "desc": "iPhone 面对面翻译一步步教：手机怎么摆、谁先说、怎么轮流，以及店里太吵、对方讲太快时怎么办。附 iPhone 内建翻译、Google 翻译与翻译蒟蒻的开法。",
-    "hero_alt": "小独角兽和饭店柜台人员隔著柜台，手机平放在两人中间，双方都低头看著自己那一侧的画面"
+    "title": "iPhone 翻译语言包怎么删除？语音包、翻译包分开删，没 Wi‑Fi 怎么下载",
+    "desc": "离线翻译的语言包分两种：语音包可以在翻译蒟蒻里直接删，翻译语言包由 iOS 保管，要到 iPhone“设置”删。这篇写两种怎么删、删了会怎样，以及没有 Wi‑Fi 时下载语音包会发生什么事。",
+    "hero_alt": "小独角兽坐在一堆小箱子旁边整理，把用不到的箱子放到一边，手机放在旁边"
    },
    "en": {
-    "title": "How to Use Face-to-Face Translation on iPhone",
-    "desc": "Learn where to place your iPhone, how to take turns, and what to do in a noisy place. Includes steps for Apple Translate, Google Translate, and Konjac Translate.",
-    "hero_alt": "A little unicorn and a hotel desk clerk look down at their sides of a phone lying flat between them on the counter"
+    "title": "How to Delete iPhone Translation and Speech Language Packs",
+    "desc": "Learn where to delete speech and translation language packs on iPhone, what happens afterward, and how speech downloads work without Wi‑Fi.",
+    "hero_alt": "A little unicorn sorts a pile of small boxes, setting aside the ones it no longer needs, with a phone nearby"
    },
    "es": {
-    "title": "Cómo traducir conversaciones cara a cara con el iPhone",
-    "desc": "Aprende dónde colocar el iPhone, cómo turnarte y qué hacer si hay ruido. Pasos para Traducir de Apple, el Traductor de Google y Gelatina Traductora.",
-    "hero_alt": "Un pequeño unicornio y un recepcionista de hotel miran cada uno su lado de un teléfono colocado sobre el mostrador entre ambos"
+    "title": "Cómo eliminar paquetes de traducción y voz del iPhone",
+    "desc": "Descubre dónde eliminar paquetes de voz y traducción del iPhone, qué ocurre después y cómo descargar paquetes de voz sin Wi‑Fi.",
+    "hero_alt": "Un pequeño unicornio ordena un montón de cajas, aparta las que ya no necesita y tiene un teléfono cerca"
    },
    "de": {
-    "title": "Gespräche auf dem iPhone direkt übersetzen: So geht’s",
-    "desc": "So legst du dein iPhone für ein übersetztes Gespräch hin, wechselst dich beim Sprechen ab und kommst mit Lärm zurecht. Mit Schritten für drei Apps.",
-    "hero_alt": "Ein kleines Einhorn und eine Person am Hotelempfang schauen auf ihre Seiten eines Telefons, das flach zwischen ihnen auf dem Tresen liegt"
+    "title": "Übersetzungs- und Sprachpakete auf dem iPhone löschen",
+    "desc": "So löschst du Sprach- und Übersetzungspakete auf dem iPhone, erfährst, was danach passiert, und lädst Sprachpakete ohne WLAN.",
+    "hero_alt": "Ein kleines Einhorn sortiert kleine Schachteln aus, die es nicht mehr braucht. Daneben liegt ein Handy."
    },
    "fr": {
-    "title": "Comment traduire une conversation face à face sur iPhone",
-    "desc": "Où poser votre iPhone, comment parler à tour de rôle et que faire dans le bruit. Étapes pour Traduire, Google Traduction et Gelée Traductrice.",
-    "hero_alt": "Une petite licorne et un réceptionniste d’hôtel regardent chacun leur côté d’un téléphone posé à plat entre eux sur le comptoir"
+    "title": "Supprimer les packs de traduction et de voix sur iPhone",
+    "desc": "Découvrez où supprimer les packs de traduction et de voix sur iPhone, ce qui se passe ensuite et comment les télécharger sans Wi‑Fi.",
+    "hero_alt": "Une petite licorne trie une pile de boîtes, met de côté celles dont elle n’a plus besoin, avec un téléphone à proximité"
    },
    "pt-BR": {
-    "title": "Como traduzir conversas cara a cara no iPhone",
-    "desc": "Saiba onde colocar o iPhone, como alternar as falas e o que fazer em lugares barulhentos. Veja os passos no Traduzir, Google Tradutor e Gelatina Tradutora.",
-    "hero_alt": "Um pequeno unicórnio e uma recepcionista de hotel olham para seus lados de um celular deitado no balcão entre eles"
+    "title": "Como apagar pacotes de tradução e fala do iPhone",
+    "desc": "Veja onde apagar pacotes de tradução e fala no iPhone, o que acontece depois e como baixar pacotes de fala sem Wi‑Fi.",
+    "hero_alt": "Um pequeno unicórnio organiza uma pilha de caixas, separa as que não precisa mais e deixa um celular por perto"
    }
   }
  },
@@ -164,6 +164,48 @@
     "title": "Escreva no seu idioma e responda no da outra pessoa: como usar um teclado tradutor no iPhone",
     "desc": "Escreva no seu idioma, mude para o teclado da Gelatina Tradutora e substitua o texto pela tradução. Veja como configurar e usar com privacidade.",
     "hero_alt": "Um pequeno unicórnio está sentado em um café com um celular nas mãos; abaixo, um teclado aparece sob balões de conversa que mudam de idioma"
+   }
+  }
+ },
+ {
+  "slug": "iphone-face-to-face-translation",
+  "date": "2026-11-20",
+  "run": "/Users/johnkeng/Works/自製 Apple APP/官網SEO/部落格/konjac/runs/2026-11-20-iphone-face-to-face-translation",
+  "langs": {
+   "zh-Hant": {
+    "title": "iPhone 面對面翻譯怎麼用？手機擺法、輪流說話與吵雜時的做法",
+    "desc": "iPhone 面對面翻譯一步步教：手機怎麼擺、誰先說、怎麼輪流，以及店裡太吵、對方講太快時怎麼辦。附 iPhone 內建翻譯、Google 翻譯與翻譯蒟蒻的開法。",
+    "hero_alt": "小獨角獸和飯店櫃檯人員隔著櫃檯，手機平放在兩人中間，雙方都低頭看著自己那一側的畫面"
+   },
+   "zh-Hans": {
+    "title": "iPhone 面对面翻译怎么用？手机摆法、轮流说话与吵杂时的做法",
+    "desc": "iPhone 面对面翻译一步步教：手机怎么摆、谁先说、怎么轮流，以及店里太吵、对方讲太快时怎么办。附 iPhone 内建翻译、Google 翻译与翻译蒟蒻的开法。",
+    "hero_alt": "小独角兽和饭店柜台人员隔著柜台，手机平放在两人中间，双方都低头看著自己那一侧的画面"
+   },
+   "en": {
+    "title": "How to Use Face-to-Face Translation on iPhone",
+    "desc": "Learn where to place your iPhone, how to take turns, and what to do in a noisy place. Includes steps for Apple Translate, Google Translate, and Konjac Translate.",
+    "hero_alt": "A little unicorn and a hotel desk clerk look down at their sides of a phone lying flat between them on the counter"
+   },
+   "es": {
+    "title": "Cómo traducir conversaciones cara a cara con el iPhone",
+    "desc": "Aprende dónde colocar el iPhone, cómo turnarte y qué hacer si hay ruido. Pasos para Traducir de Apple, el Traductor de Google y Gelatina Traductora.",
+    "hero_alt": "Un pequeño unicornio y un recepcionista de hotel miran cada uno su lado de un teléfono colocado sobre el mostrador entre ambos"
+   },
+   "de": {
+    "title": "Gespräche auf dem iPhone direkt übersetzen: So geht’s",
+    "desc": "So legst du dein iPhone für ein übersetztes Gespräch hin, wechselst dich beim Sprechen ab und kommst mit Lärm zurecht. Mit Schritten für drei Apps.",
+    "hero_alt": "Ein kleines Einhorn und eine Person am Hotelempfang schauen auf ihre Seiten eines Telefons, das flach zwischen ihnen auf dem Tresen liegt"
+   },
+   "fr": {
+    "title": "Comment traduire une conversation face à face sur iPhone",
+    "desc": "Où poser votre iPhone, comment parler à tour de rôle et que faire dans le bruit. Étapes pour Traduire, Google Traduction et Gelée Traductrice.",
+    "hero_alt": "Une petite licorne et un réceptionniste d’hôtel regardent chacun leur côté d’un téléphone posé à plat entre eux sur le comptoir"
+   },
+   "pt-BR": {
+    "title": "Como traduzir conversas cara a cara no iPhone",
+    "desc": "Saiba onde colocar o iPhone, como alternar as falas e o que fazer em lugares barulhentos. Veja os passos no Traduzir, Google Tradutor e Gelatina Tradutora.",
+    "hero_alt": "Um pequeno unicórnio e uma recepcionista de hotel olham para seus lados de um celular deitado no balcão entre eles"
    }
   }
  },
