@@ -42,7 +42,7 @@
 <link rel="alternate" hreflang="x-default" href="https://sonaorbit.app/konjac/">
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/icon-32.png">
 <link rel="apple-touch-icon" href="../assets/icon-180.png">
-<link rel="stylesheet" href="../assets/style.css?v=e5799088">
+<link rel="stylesheet" href="../assets/style.css?v=1939dceb">
 <script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/konjac/*"},{"not":{"selector_matches":"[download],[target=_blank],.no-prerender"}}]},"eagerness":"moderate"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "Желе-перекладач", "description": "Желе-перекладач — перекладач для iPhone для подорожей і роботи: розмова віч-на-віч, переклад тексту та власні картки з фразами. Усе перекладається просто на iPhone, навіть без інтернету. Обліковий запис не потрібен.", "operatingSystem": "iOS", "applicationCategory": "TravelApplication", "inLanguage": "uk", "url": "https://sonaorbit.app/konjac/uk/", "image": "https://sonaorbit.app/konjac/assets/icon-512.png", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Sona Orbit"}, "downloadUrl": "https://apps.apple.com/app/id6827317482"}</script>
 </head>
@@ -104,13 +104,35 @@
 </div></section>
 <section class="h2-feat tone-1" id="type"><div class="wrap h2-feat-grid flip">
 <div class="h2-feat-text">
-<p class="h2-kicker">Введення тексту</p>
-<h2>Не можете говорити вголос? Наберіть текст.</h2>
-<p class="h2-body">У тихому місці або коли співрозмовник говорить надто швидко, просто наберіть текст. Переклад можна розгорнути на весь екран і показати співрозмовнику.</p>
-<ul class="h2-points"><li>Скопіюйте переклад або озвучте його</li><li>Міняйте мови місцями одним дотиком</li></ul>
+<p class="h2-kicker">Переклад</p>
+<h2>Введіть або сфотографуйте, а потім вивчіть фразу</h2>
+<p class="h2-body">На вкладці «Переклад» введіть речення або торкніться камери в куті поля, щоб зробити фото чи вибрати його з Фото. Текст на фото розпізнається на iPhone і потрапляє в поле, а саме фото не зберігається. Після перекладу виділяються 2–3 фрази, які варто вивчити. Торкніться однієї, щоб побачити значення, почути її, прочитати приклад і зберегти як картку для тренування. Невимушений, ввічливий і короткий варіанти — одразу нижче. Ключові фрази та інші способи сказати потребують Apple Intelligence або вашого власного ключа ШІ. У безкоштовній версії їх отримують за натисканням кнопки, 10 разів на день разом із клавіатурою, а в Pro обмежень немає. Без ШІ натомість з’являється список «Слово за словом».</p>
+<ul class="h2-points"><li>Переклад фото працює офлайн, щойно мови завантажено</li><li>Значення береться з перекладу Apple на пристрої, а приклад пише ШІ</li><li>Збережені фрази потрапляють у набір «Вивчені фрази» і не враховуються в 3 безкоштовних картках</li><li>Покажіть переклад на весь екран, скопіюйте його або прослухайте</li></ul>
 
 </div>
-<figure class="h2-shot"><div class="h2-stage"><div class="phone solo"><img src="../assets/shots/uk/text.webp" alt="Не можете говорити вголос? Наберіть текст." width="640" height="1391" loading="lazy" decoding="async"></div></div><figcaption class="h2-cap">▲ Наберіть речення й натисніть «Переклад».</figcaption></figure>
+<figure class="h2-shot"><div class="h2-stage"><div class="sdemo" role="group" aria-label="Переклад">
+<input type="checkbox" id="sd-cam" class="kd-in sd-cam-in">
+<input type="radio" name="sp" id="sp0" class="kd-in sp0" checked><input type="radio" name="sp" id="sp1" class="kd-in sp1"><input type="radio" name="sp" id="sp2" class="kd-in sp2">
+<input type="checkbox" id="sd-save1" class="kd-in sv1"><input type="checkbox" id="sd-save2" class="kd-in sv2">
+<div class="sd-in"><p class="sd-src">Не могли б ви порекомендувати добру кав’ярню тут поблизу?</p><label for="sd-cam" class="sd-cam" title="Перекласти фото">📷</label>
+<div class="sd-menu"><p>Перекласти фото</p><span>Зробити фото</span><span>Вибрати з Фото</span></div></div>
+<div class="sd-out"><p class="sd-tr"><label for="sp1" class="sd-hl h1">Could you recommend</label> a good coffee shop <label for="sp2" class="sd-hl h2">near here</label>?</p>
+<p class="kd-hint">👆 Торкніться виділеної фрази, щоб побачити її значення та як її вживати</p>
+<p class="kd-h">Інші способи сказати</p><div class="kd-row"><span class="kd-tag">Розмовний</span><span class="kd-txt">Know any good coffee shops around here?</span><span class="kd-play" aria-hidden="true">🔊</span></div><div class="kd-row"><span class="kd-tag">Ввічливий</span><span class="kd-txt">Would you happen to know a good coffee shop nearby?</span><span class="kd-play" aria-hidden="true">🔊</span></div><div class="kd-row"><span class="kd-tag">Короткий</span><span class="kd-txt">Any good coffee shops nearby?</span><span class="kd-play" aria-hidden="true">🔊</span></div></div>
+<div class="sd-sheet s1"><label for="sp0" class="sd-x" aria-label="×">×</label>
+<p class="sd-ph">Could you recommend</p>
+<p class="sd-k">Значення</p><p class="sd-v">Не могли б ви порекомендувати …?</p>
+<p class="sd-k">Приклад</p><div class="sd-ex"><span>Could you recommend a good place for dinner?</span><small>Не могли б ви порекомендувати гарне місце для вечері?</small></div>
+<div class="sd-btns"><label for="sd-save1" class="sd-save">Зберегти як картку</label><span class="sd-say">🔊 Озвучити</span></div>
+<p class="sd-toast">✓ Збережено у «Вивчені фрази»</p>
+<p class="sd-note">Створено ШІ; можливі помилки.</p></div><div class="sd-sheet s2"><label for="sp0" class="sd-x" aria-label="×">×</label>
+<p class="sd-ph">near here</p>
+<p class="sd-k">Значення</p><p class="sd-v">тут поблизу</p>
+<p class="sd-k">Приклад</p><div class="sd-ex"><span>Is there a pharmacy near here?</span><small>Чи є тут поблизу аптека?</small></div>
+<div class="sd-btns"><label for="sd-save2" class="sd-save">Зберегти як картку</label><span class="sd-say">🔊 Озвучити</span></div>
+<p class="sd-toast">✓ Збережено у «Вивчені фрази»</p>
+<p class="sd-note">Створено ШІ; можливі помилки.</p></div>
+</div></div><figcaption class="h2-cap">▲ Спробуйте: торкніться камери, потім виділеної фрази.</figcaption></figure>
 </div></section>
 <section class="h2-feat tone-2" id="offline"><div class="wrap h2-feat-grid">
 <div class="h2-feat-text">
@@ -176,8 +198,8 @@
 <section class="h2-plans"><div class="wrap">
 <h2>Безкоштовна версія і Pro</h2>
 <div class="h2-plan-grid">
-<div class="h2-plan"><h3>Безкоштовно</h3><ul><li>Розмова віч-на-віч</li><li>Введення тексту й показ на весь екран</li><li>Клавіатура перекладу (варіанти від ШІ — з вашим власним ключем ШІ)</li><li>Варіанти від ШІ в клавіатурі: 10 на день</li><li>Пошук слів у клавіатурі</li><li>Офлайн-переклад</li><li>«Картки для подорожей» і 3 власні картки</li><li>Тренування з власними картками, щоденною ціллю й нагадуванням</li><li>Невеликий банер реклами (за короткий відеоролик — 15 хвилин без реклами)</li></ul></div>
-<div class="h2-plan pro"><h3>Pro</h3><ul><li>Необмежена кількість власних карток і наборів</li><li>Повна історія перекладів</li><li>Без реклами</li><li>Необмежена кількість варіантів від ШІ в клавіатурі</li><li>Підсумок ШІ для кожної розмови (з вашим власним ключем ШІ)</li></ul><p class="small">Тиждень, місяць або одноразова покупка.</p></div>
+<div class="h2-plan"><h3>Безкоштовно</h3><ul><li>Розмова віч-на-віч</li><li>Введення тексту й показ на весь екран</li><li>Переклад фото</li><li>Клавіатура перекладу (варіанти від ШІ — з вашим власним ключем ШІ)</li><li>Варіанти від ШІ та ключові фрази: 10 на день (вкладка «Переклад» і клавіатура разом)</li><li>Пошук слів у клавіатурі</li><li>Офлайн-переклад</li><li>«Картки для подорожей» і 3 власні картки</li><li>Тренування з власними картками, щоденною ціллю й нагадуванням</li><li>Невеликий банер реклами (за короткий відеоролик — 15 хвилин без реклами)</li></ul></div>
+<div class="h2-plan pro"><h3>Pro</h3><ul><li>Необмежена кількість власних карток і наборів</li><li>Повна історія перекладів</li><li>Без реклами</li><li>Необмежена кількість варіантів від ШІ та ключових фраз</li><li>Підсумок ШІ для кожної розмови (з вашим власним ключем ШІ)</li></ul><p class="small">Тиждень, місяць або одноразова покупка.</p></div>
 </div>
 </div></section>
 <section class="h2-cta"><div class="wrap">

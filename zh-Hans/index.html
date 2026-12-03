@@ -42,7 +42,7 @@
 <link rel="alternate" hreflang="x-default" href="https://sonaorbit.app/konjac/">
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/icon-32.png">
 <link rel="apple-touch-icon" href="../assets/icon-180.png">
-<link rel="stylesheet" href="../assets/style.css?v=e5799088">
+<link rel="stylesheet" href="../assets/style.css?v=1939dceb">
 <script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/konjac/*"},{"not":{"selector_matches":"[download],[target=_blank],.no-prerender"}}]},"eagerness":"moderate"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "翻译魔芋", "description": "翻译魔芋是一款专为旅行和工作打造的 iPhone 翻译 App：支持面对面对话、文字翻译，还能创建专属的常用句卡片。所有翻译都在 iPhone 上完成，没有网络也能使用，无需注册账号。", "operatingSystem": "iOS", "applicationCategory": "TravelApplication", "inLanguage": "zh-Hans", "url": "https://sonaorbit.app/konjac/zh-Hans/", "image": "https://sonaorbit.app/konjac/assets/icon-512.png", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Sona Orbit"}, "downloadUrl": "https://apps.apple.com/app/id6827317482"}</script>
 </head>
@@ -104,13 +104,35 @@
 </div></section>
 <section class="h2-feat tone-1" id="type"><div class="wrap h2-feat-grid flip">
 <div class="h2-feat-text">
-<p class="h2-kicker">打字</p>
-<h2>不方便出声时，打字就行</h2>
-<p class="h2-body">在安静的地方，或者对方说得太快时，可以直接打字。译文可以放大到占满整个屏幕，拿给对方看。</p>
-<ul class="h2-points"><li>可以复制，也可以朗读出来</li><li>两种语言一键对调</li></ul>
+<p class="h2-kicker">翻译</p>
+<h2>打字或拍照都能翻，再学一句</h2>
+<p class="h2-body">在「翻译」页输入句子，或点输入框角落的相机图标，选择「拍照」或「从相册选取」。照片中的文字会在 iPhone 上识别并放进输入框，照片不会保留。翻译后，译文中 2～3 个值得学的短语会高亮显示，点一下就能查看意思、听发音、看例句，还可以存为卡片来练习。口语、礼貌、简短的说法就在下方。重点短语与其他说法需要 Apple Intelligence 或你自己的 AI 密钥；免费版需点按钮才会生成，每天 10 次，与键盘合计，Pro 不限次数。没有 AI 时，会改为显示逐词对照。</p>
+<ul class="h2-points"><li>语言下载完成后，拍照翻译也能离线使用</li><li>意思来自 Apple 的设备端翻译，例句由 AI 撰写</li><li>保存的短语会放进「学到的短语」卡组，不计入免费的 3 张卡片</li><li>译文可全屏显示、复制或朗读</li></ul>
 
 </div>
-<figure class="h2-shot"><div class="h2-stage"><div class="phone solo"><img src="../assets/shots/zh-Hans/text.webp" alt="不方便出声时，打字就行" width="640" height="1391" loading="lazy" decoding="async"></div></div><figcaption class="h2-cap">▲ 输入一句话，点“翻译”。</figcaption></figure>
+<figure class="h2-shot"><div class="h2-stage"><div class="sdemo" role="group" aria-label="翻译">
+<input type="checkbox" id="sd-cam" class="kd-in sd-cam-in">
+<input type="radio" name="sp" id="sp0" class="kd-in sp0" checked><input type="radio" name="sp" id="sp1" class="kd-in sp1"><input type="radio" name="sp" id="sp2" class="kd-in sp2">
+<input type="checkbox" id="sd-save1" class="kd-in sv1"><input type="checkbox" id="sd-save2" class="kd-in sv2">
+<div class="sd-in"><p class="sd-src">可以推荐一家这附近不错的咖啡店吗？</p><label for="sd-cam" class="sd-cam" title="拍照翻译">📷</label>
+<div class="sd-menu"><p>拍照翻译</p><span>拍照</span><span>从相册选取</span></div></div>
+<div class="sd-out"><p class="sd-tr"><label for="sp1" class="sd-hl h1">Could you recommend</label> a good coffee shop <label for="sp2" class="sd-hl h2">near here</label>?</p>
+<p class="kd-hint">👆 点按高亮的短语，查看意思和用法</p>
+<p class="kd-h">其他说法</p><div class="kd-row"><span class="kd-tag">口语</span><span class="kd-txt">Know any good coffee shops around here?</span><span class="kd-play" aria-hidden="true">🔊</span></div><div class="kd-row"><span class="kd-tag">礼貌</span><span class="kd-txt">Would you happen to know a good coffee shop nearby?</span><span class="kd-play" aria-hidden="true">🔊</span></div><div class="kd-row"><span class="kd-tag">简短</span><span class="kd-txt">Any good coffee shops nearby?</span><span class="kd-play" aria-hidden="true">🔊</span></div></div>
+<div class="sd-sheet s1"><label for="sp0" class="sd-x" aria-label="×">×</label>
+<p class="sd-ph">Could you recommend</p>
+<p class="sd-k">意思</p><p class="sd-v">可以推荐……吗？</p>
+<p class="sd-k">例句</p><div class="sd-ex"><span>Could you recommend a good place for dinner?</span><small>可以推荐一个适合吃晚餐的好地方吗？</small></div>
+<div class="sd-btns"><label for="sd-save1" class="sd-save">存为卡片</label><span class="sd-say">🔊 朗读</span></div>
+<p class="sd-toast">✓ 已存到“学到的短语”</p>
+<p class="sd-note">由 AI 生成，可能有错误。</p></div><div class="sd-sheet s2"><label for="sp0" class="sd-x" aria-label="×">×</label>
+<p class="sd-ph">near here</p>
+<p class="sd-k">意思</p><p class="sd-v">这附近</p>
+<p class="sd-k">例句</p><div class="sd-ex"><span>Is there a pharmacy near here?</span><small>这附近有药店吗？</small></div>
+<div class="sd-btns"><label for="sd-save2" class="sd-save">存为卡片</label><span class="sd-say">🔊 朗读</span></div>
+<p class="sd-toast">✓ 已存到“学到的短语”</p>
+<p class="sd-note">由 AI 生成，可能有错误。</p></div>
+</div></div><figcaption class="h2-cap">▲ 试试看：点相机，再点高亮的短语。</figcaption></figure>
 </div></section>
 <section class="h2-feat tone-2" id="offline"><div class="wrap h2-feat-grid">
 <div class="h2-feat-text">
@@ -176,8 +198,8 @@
 <section class="h2-plans"><div class="wrap">
 <h2>免费版与 Pro</h2>
 <div class="h2-plan-grid">
-<div class="h2-plan"><h3>免费</h3><ul><li>面对面对话</li><li>打字翻译、全屏显示</li><li>翻译键盘与 AI 其他说法</li><li>键盘中的 AI 其他说法：每天 10 次</li><li>在键盘中查词</li><li>离线翻译</li><li>旅途随手卡，另可自建 3 张卡片</li><li>练习你的卡片，可设置每日目标和提醒</li><li>底部有小横幅广告（看一段短视频，15 分钟内不显示广告）</li></ul></div>
-<div class="h2-plan pro"><h3>Pro</h3><ul><li>不限数量的自定卡片和卡片组</li><li>完整翻译历史</li><li>无广告</li><li>键盘中的 AI 其他说法不限次数</li><li>每段对话的 AI 摘要</li></ul><p class="small">可按周、按月订阅，或一次买断。</p></div>
+<div class="h2-plan"><h3>免费</h3><ul><li>面对面对话</li><li>打字翻译、全屏显示</li><li>拍照翻译</li><li>翻译键盘与 AI 其他说法</li><li>AI 其他说法与重点短语：每天 10 次（「翻译」页与键盘合计）</li><li>在键盘中查词</li><li>离线翻译</li><li>旅途随手卡，另可自建 3 张卡片</li><li>练习你的卡片，可设置每日目标和提醒</li><li>底部有小横幅广告（看一段短视频，15 分钟内不显示广告）</li></ul></div>
+<div class="h2-plan pro"><h3>Pro</h3><ul><li>不限数量的自定卡片和卡片组</li><li>完整翻译历史</li><li>无广告</li><li>AI 其他说法与重点短语不限次数</li><li>每段对话的 AI 摘要</li></ul><p class="small">可按周、按月订阅，或一次买断。</p></div>
 </div>
 </div></section>
 <section class="h2-cta"><div class="wrap">
@@ -186,7 +208,7 @@
 <a class="store" href="https://apps.apple.com/app/id6827317482"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.77-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.82-.81-3-.79-1.54.02-2.96.9-3.76 2.27-1.6 2.78-.41 6.9 1.15 9.16.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.23-.02 2.01-1.12 2.76-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.42-3.67zM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.02.61-2.67 1.37-.58.67-1.1 1.76-.96 2.8 1.02.08 2.06-.52 2.69-1.28z"/></svg><span>在 App Store 下载</span></a>
 <p class="small">iPhone · iOS 18 或更高版本 · 免费下载 · <a href="../zh-Hans/support/#guide">各个页面怎么用</a></p>
 </div></section>
-<!--home-latest:start--><section class="hl" aria-labelledby="hl-h"><style>.hl{max-width:1080px;margin:56px auto 24px;padding:0 20px;box-sizing:border-box}.hl h2{margin:0 0 18px;font-size:clamp(1.3rem,2.6vw,1.7rem);text-wrap:balance}.hl-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px}.hl-card{display:flex;flex-direction:column;gap:8px;padding:0 0 16px;border-radius:16px;overflow:hidden;background:#f7f4fb;color:inherit;text-decoration:none;transition:transform .15s}.hl-card:hover{transform:translateY(-2px)}.hl-card img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;display:block}.hl-date{padding:4px 16px 0;font-size:.8rem;opacity:.65;font-variant-numeric:tabular-nums}.hl-card strong{padding:0 16px;font-size:1rem;line-height:1.4;font-weight:650;text-wrap:pretty}.hl-more{display:inline-block;margin-top:16px;color:#7a57b8;font-weight:600;text-decoration:none}.hl-more:hover{text-decoration:underline}@media (prefers-color-scheme:dark){.hl-card{background:#221d2a}.hl-more{color:#b9a0e6}}@media (prefers-reduced-motion:reduce){.hl-card{transition:none}}</style><h2 id="hl-h">最新文章</h2><div class="hl-grid"><a class="hl-card" href="/konjac/zh-Hans/blog/delete-iphone-translation-languages/"><img src="/konjac/assets/blog/delete-iphone-translation-languages/hero.webp" alt="小独角兽坐在一堆小箱子旁边整理，把用不到的箱子放到一边，手机放在旁边" width="600" height="400" loading="lazy" decoding="async"><span class="hl-date">2026-12-03</span><strong>iPhone 翻译语言包怎么删除？语音包、翻译包分开删，没 Wi‑Fi 怎么下载</strong></a><a class="hl-card" href="/konjac/zh-Hans/blog/learn-phrases-with-translation-keyboard/"><img src="/konjac/assets/blog/learn-phrases-with-translation-keyboard/hero.webp" alt="小独角兽坐在书桌前，一手拿著手机，一手翻著一叠彩色小卡片" width="600" height="400" loading="lazy" decoding="async"><span class="hl-date">2026-12-03</span><strong>用翻译键盘背句子：送出的译文自动存成卡片，每天练一点</strong></a><a class="hl-card" href="/konjac/zh-Hans/blog/zhuyin-english-word-lookup-keyboard/"><img src="/konjac/assets/blog/zhuyin-english-word-lookup-keyboard/hero.webp" alt="小独角兽看著手机键盘，键盘上方浮出几个小泡泡，像是一个个候选单字" width="600" height="400" loading="lazy" decoding="async"><span class="hl-date">2026-12-03</span><strong>iPhone 键盘用注音查英文单字：打注音出英文，打英文出中文</strong></a></div><a class="hl-more" href="/konjac/zh-Hans/blog/">查看全部文章 →</a></section><!--home-latest:end--></main>
+<!--home-latest:start--><section class="hl" aria-labelledby="hl-h"><style>.hl{max-width:1080px;margin:56px auto 24px;padding:0 20px;box-sizing:border-box}.hl h2{margin:0 0 18px;font-size:clamp(1.3rem,2.6vw,1.7rem);text-wrap:balance}.hl-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px}.hl-card{display:flex;flex-direction:column;gap:8px;padding:0 0 16px;border-radius:16px;overflow:hidden;background:#f7f4fb;color:inherit;text-decoration:none;transition:transform .15s}.hl-card:hover{transform:translateY(-2px)}.hl-card img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;display:block}.hl-date{padding:4px 16px 0;font-size:.8rem;opacity:.65;font-variant-numeric:tabular-nums}.hl-card strong{padding:0 16px;font-size:1rem;line-height:1.4;font-weight:650;text-wrap:pretty}.hl-more{display:inline-block;margin-top:16px;color:#7a57b8;font-weight:600;text-decoration:none}.hl-more:hover{text-decoration:underline}@media (prefers-color-scheme:dark){.hl-card{background:#221d2a}.hl-more{color:#b9a0e6}}@media (prefers-reduced-motion:reduce){.hl-card{transition:none}}</style><h2 id="hl-h">最新文章</h2><div class="hl-grid"><a class="hl-card" href="/konjac/zh-Hans/blog/iphone-photo-translation-offline/"><img src="/konjac/assets/blog/iphone-photo-translation-offline/hero.webp" alt="小独角兽在餐厅桌边举起手机，对着一张菜单拍照" width="600" height="400" loading="lazy" decoding="async"><span class="hl-date">2026-12-04</span><strong>iPhone 拍照翻译怎么用？菜单、告示、说明书拍一张就翻，离线也行</strong></a><a class="hl-card" href="/konjac/zh-Hans/blog/learn-key-phrases-from-translations/"><img src="/konjac/assets/blog/learn-key-phrases-from-translations/hero.webp" alt="小独角兽拿着黄色荧光笔，在一张大纸条上画重点" width="600" height="400" loading="lazy" decoding="async"><span class="hl-date">2026-12-04</span><strong>翻完顺便学一句：翻译结果标出重点短语，点开看意思、例句，存为卡片</strong></a><a class="hl-card" href="/konjac/zh-Hans/blog/delete-iphone-translation-languages/"><img src="/konjac/assets/blog/delete-iphone-translation-languages/hero.webp" alt="小独角兽坐在一堆小箱子旁边整理，把用不到的箱子放到一边，手机放在旁边" width="600" height="400" loading="lazy" decoding="async"><span class="hl-date">2026-12-03</span><strong>iPhone 翻译语言包怎么删除？语音包、翻译包分开删，没 Wi‑Fi 怎么下载</strong></a></div><a class="hl-more" href="/konjac/zh-Hans/blog/">查看全部文章 →</a></section><!--home-latest:end--></main>
 <footer class="site-footer"><div class="wrap">
 <div class="foot-links">
 <a href="../zh-Hans/support/">支持</a>

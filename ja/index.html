@@ -42,7 +42,7 @@
 <link rel="alternate" hreflang="x-default" href="https://sonaorbit.app/konjac/">
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/icon-32.png">
 <link rel="apple-touch-icon" href="../assets/icon-180.png">
-<link rel="stylesheet" href="../assets/style.css?v=e5799088">
+<link rel="stylesheet" href="../assets/style.css?v=1939dceb">
 <script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/konjac/*"},{"not":{"selector_matches":"[download],[target=_blank],.no-prerender"}}]},"eagerness":"moderate"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "こんにゃく翻訳", "description": "こんにゃく翻訳は、旅行や仕事で使えるiPhone用の翻訳アプリ。対面での会話、テキスト翻訳、自分だけのフレーズカードに対応しています。翻訳はすべてiPhone上で行われるので、オフラインでも安心。アカウント登録は不要です。", "operatingSystem": "iOS", "applicationCategory": "TravelApplication", "inLanguage": "ja", "url": "https://sonaorbit.app/konjac/ja/", "image": "https://sonaorbit.app/konjac/assets/icon-512.png", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Sona Orbit"}, "downloadUrl": "https://apps.apple.com/app/id6827317482"}</script>
 </head>
@@ -104,13 +104,35 @@
 </div></section>
 <section class="h2-feat tone-1" id="type"><div class="wrap h2-feat-grid flip">
 <div class="h2-feat-text">
-<p class="h2-kicker">文字入力</p>
-<h2>声を出せないときは、入力で。</h2>
-<p class="h2-body">静かな場所や、相手の話が速すぎるときは、文字で入力できます。翻訳を画面いっぱいに表示して、相手に見せることもできます。</p>
-<ul class="h2-points"><li>コピーも読み上げもできます</li><li>2つの言語をワンタップで入れ替え</li></ul>
+<p class="h2-kicker">翻訳</p>
+<h2>入力でも撮影でも翻訳して、フレーズをひとつ学ぶ</h2>
+<p class="h2-body">「翻訳」タブで文を入力するか、入力欄の右上にあるカメラをタップして、「写真を撮る」または「写真から選ぶ」で写真を用意します。写真の文字はiPhone上で読み取られて入力欄に入り、写真は保存されません。翻訳すると、学ぶ価値のある2〜3個のフレーズが強調表示されます。タップすると意味を確認でき、音声を聞いたり、例文を読んだり、カードとして保存して練習したりできます。カジュアル、丁寧、短い言い方はそのすぐ下に表示されます。重要フレーズと別の言い方には、Apple Intelligenceまたはご自身のAIキーが必要です。無料版ではボタンをタップすると表示され、1日10回までキーボードと共通で、Proは無制限です。AIを使えない場合は、代わりに単語ごとの対訳が表示されます。</p>
+<ul class="h2-points"><li>言語をダウンロードしておけば、写真翻訳はオフラインでも使えます</li><li>意味はAppleのオンデバイス翻訳によるもので、例文はAIが作成します</li><li>保存したフレーズは「学んだフレーズ」デッキに入り、無料の3枚には数えません</li><li>翻訳を全画面で表示したり、コピーや読み上げをしたりできます</li></ul>
 
 </div>
-<figure class="h2-shot"><div class="h2-stage"><div class="phone solo"><img src="../assets/shots/ja/text.webp" alt="声を出せないときは、入力で。" width="640" height="1391" loading="lazy" decoding="async"></div></div><figcaption class="h2-cap">▲ 文を入力して「翻訳」をタップします。</figcaption></figure>
+<figure class="h2-shot"><div class="h2-stage"><div class="sdemo" role="group" aria-label="翻訳">
+<input type="checkbox" id="sd-cam" class="kd-in sd-cam-in">
+<input type="radio" name="sp" id="sp0" class="kd-in sp0" checked><input type="radio" name="sp" id="sp1" class="kd-in sp1"><input type="radio" name="sp" id="sp2" class="kd-in sp2">
+<input type="checkbox" id="sd-save1" class="kd-in sv1"><input type="checkbox" id="sd-save2" class="kd-in sv2">
+<div class="sd-in"><p class="sd-src">この近くでおすすめのコーヒーショップを教えてもらえますか？</p><label for="sd-cam" class="sd-cam" title="写真を翻訳">📷</label>
+<div class="sd-menu"><p>写真を翻訳</p><span>写真を撮る</span><span>写真から選ぶ</span></div></div>
+<div class="sd-out"><p class="sd-tr"><label for="sp1" class="sd-hl h1">Could you recommend</label> a good coffee shop <label for="sp2" class="sd-hl h2">near here</label>?</p>
+<p class="kd-hint">👆 ハイライトされたフレーズをタップすると、意味と使い方が表示されます</p>
+<p class="kd-h">別の言い方</p><div class="kd-row"><span class="kd-tag">カジュアル</span><span class="kd-txt">Know any good coffee shops around here?</span><span class="kd-play" aria-hidden="true">🔊</span></div><div class="kd-row"><span class="kd-tag">丁寧</span><span class="kd-txt">Would you happen to know a good coffee shop nearby?</span><span class="kd-play" aria-hidden="true">🔊</span></div><div class="kd-row"><span class="kd-tag">簡潔</span><span class="kd-txt">Any good coffee shops nearby?</span><span class="kd-play" aria-hidden="true">🔊</span></div></div>
+<div class="sd-sheet s1"><label for="sp0" class="sd-x" aria-label="×">×</label>
+<p class="sd-ph">Could you recommend</p>
+<p class="sd-k">意味</p><p class="sd-v">おすすめを教えてもらえますか？</p>
+<p class="sd-k">例文</p><div class="sd-ex"><span>Could you recommend a good place for dinner?</span><small>夕食におすすめの店を教えてもらえますか？</small></div>
+<div class="sd-btns"><label for="sd-save1" class="sd-save">カードとして保存</label><span class="sd-say">🔊 読み上げ</span></div>
+<p class="sd-toast">✓ 「学んだフレーズ」に保存しました</p>
+<p class="sd-note">AIが作成した内容には誤りが含まれる場合があります。</p></div><div class="sd-sheet s2"><label for="sp0" class="sd-x" aria-label="×">×</label>
+<p class="sd-ph">near here</p>
+<p class="sd-k">意味</p><p class="sd-v">この近く</p>
+<p class="sd-k">例文</p><div class="sd-ex"><span>Is there a pharmacy near here?</span><small>この近くに薬局はありますか？</small></div>
+<div class="sd-btns"><label for="sd-save2" class="sd-save">カードとして保存</label><span class="sd-say">🔊 読み上げ</span></div>
+<p class="sd-toast">✓ 「学んだフレーズ」に保存しました</p>
+<p class="sd-note">AIが作成した内容には誤りが含まれる場合があります。</p></div>
+</div></div><figcaption class="h2-cap">▲ 試してみましょう：カメラをタップし、強調されたフレーズをタップ。</figcaption></figure>
 </div></section>
 <section class="h2-feat tone-2" id="offline"><div class="wrap h2-feat-grid">
 <div class="h2-feat-text">
@@ -176,8 +198,8 @@
 <section class="h2-plans"><div class="wrap">
 <h2>無料版とPro</h2>
 <div class="h2-plan-grid">
-<div class="h2-plan"><h3>無料</h3><ul><li>対面での会話</li><li>文字入力と全画面表示</li><li>AIの言い換え付き翻訳キーボード</li><li>翻訳キーボードのAIの言い換え：1日10回</li><li>キーボードで単語を調べる</li><li>オフライン翻訳</li><li>旅のフレーズカードと、自分のカード3枚</li><li>毎日の目標とリマインダーで、自分のカードを練習</li><li>小さなバナー広告（短い動画を見ると15分間広告なし）</li></ul></div>
-<div class="h2-plan pro"><h3>Pro</h3><ul><li>カスタムカードとデッキを無制限に作成</li><li>翻訳履歴をすべて表示</li><li>広告なし</li><li>翻訳キーボードのAIの言い換えを無制限に利用</li><li>会話ごとのAI要約</li></ul><p class="small">週額、月額、買い切りから選べます。</p></div>
+<div class="h2-plan"><h3>無料</h3><ul><li>対面での会話</li><li>文字入力と全画面表示</li><li>写真翻訳</li><li>AIの言い換え付き翻訳キーボード</li><li>AIの言い換えと重要フレーズ：1日10回（翻訳タブとキーボードの合計）</li><li>キーボードで単語を調べる</li><li>オフライン翻訳</li><li>旅のフレーズカードと、自分のカード3枚</li><li>毎日の目標とリマインダーで、自分のカードを練習</li><li>小さなバナー広告（短い動画を見ると15分間広告なし）</li></ul></div>
+<div class="h2-plan pro"><h3>Pro</h3><ul><li>カスタムカードとデッキを無制限に作成</li><li>翻訳履歴をすべて表示</li><li>広告なし</li><li>AIの言い換えと重要フレーズを無制限に利用</li><li>会話ごとのAI要約</li></ul><p class="small">週額、月額、買い切りから選べます。</p></div>
 </div>
 </div></section>
 <section class="h2-cta"><div class="wrap">

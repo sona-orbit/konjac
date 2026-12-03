@@ -42,7 +42,7 @@
 <link rel="alternate" hreflang="x-default" href="https://sonaorbit.app/konjac/">
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/icon-32.png">
 <link rel="apple-touch-icon" href="../assets/icon-180.png">
-<link rel="stylesheet" href="../assets/style.css?v=e5799088">
+<link rel="stylesheet" href="../assets/style.css?v=1939dceb">
 <script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/konjac/*"},{"not":{"selector_matches":"[download],[target=_blank],.no-prerender"}}]},"eagerness":"moderate"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "Желе-переводчик", "description": "Желе-переводчик — переводчик для iPhone в поездках и на работе: живой разговор лицом к лицу, перевод текста и ваши собственные карточки с фразами. Всё переводится прямо на iPhone, даже без интернета. Регистрация не нужна.", "operatingSystem": "iOS", "applicationCategory": "TravelApplication", "inLanguage": "ru", "url": "https://sonaorbit.app/konjac/ru/", "image": "https://sonaorbit.app/konjac/assets/icon-512.png", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Sona Orbit"}, "downloadUrl": "https://apps.apple.com/app/id6827317482"}</script>
 </head>
@@ -104,13 +104,35 @@
 </div></section>
 <section class="h2-feat tone-1" id="type"><div class="wrap h2-feat-grid flip">
 <div class="h2-feat-text">
-<p class="h2-kicker">Ввод текста</p>
-<h2>Не можете говорить вслух? Напишите.</h2>
-<p class="h2-body">В тихом месте или когда собеседник говорит слишком быстро, просто напишите текст. Перевод можно развернуть на весь экран и показать собеседнику.</p>
-<ul class="h2-points"><li>Скопируйте перевод или прослушайте его</li><li>Поменять два языка местами можно одним нажатием</li></ul>
+<p class="h2-kicker">Перевод</p>
+<h2>Введите текст или сфотографируйте, а потом выучите фразу</h2>
+<p class="h2-body">На вкладке «Перевод» введите предложение или нажмите на камеру в углу поля, чтобы сделать фото или выбрать его из Фото. Текст на снимке распознаётся на iPhone и попадает в поле, а само фото не сохраняется. После перевода выделяются 2–3 фразы, которые стоит выучить. Нажмите на фразу, чтобы увидеть значение, послушать её, прочитать пример и сохранить как карточку для повторения. Разговорный, вежливый и краткий варианты показаны сразу ниже. Ключевые фразы и другие варианты требуют Apple Intelligence или вашего ключа ИИ. В бесплатной версии их можно получить нажатием кнопки, 10 раз в день вместе с клавиатурой, а в Pro без ограничений. Без ИИ вместо них появляется список «По словам».</p>
+<ul class="h2-points"><li>Перевод фото работает офлайн, когда языки загружены</li><li>Значение берётся из перевода Apple на устройстве, а пример пишет ИИ</li><li>Сохранённые фразы попадают в набор «Выученные фразы» и не входят в 3 бесплатные карточки</li><li>Перевод можно показать на весь экран, скопировать или озвучить</li></ul>
 
 </div>
-<figure class="h2-shot"><div class="h2-stage"><div class="phone solo"><img src="../assets/shots/ru/text.webp" alt="Не можете говорить вслух? Напишите." width="640" height="1391" loading="lazy" decoding="async"></div></div><figcaption class="h2-cap">▲ Введите фразу и нажмите «Перевод».</figcaption></figure>
+<figure class="h2-shot"><div class="h2-stage"><div class="sdemo" role="group" aria-label="Перевод">
+<input type="checkbox" id="sd-cam" class="kd-in sd-cam-in">
+<input type="radio" name="sp" id="sp0" class="kd-in sp0" checked><input type="radio" name="sp" id="sp1" class="kd-in sp1"><input type="radio" name="sp" id="sp2" class="kd-in sp2">
+<input type="checkbox" id="sd-save1" class="kd-in sv1"><input type="checkbox" id="sd-save2" class="kd-in sv2">
+<div class="sd-in"><p class="sd-src">Не могли бы вы порекомендовать хорошую кофейню поблизости?</p><label for="sd-cam" class="sd-cam" title="Перевести фото">📷</label>
+<div class="sd-menu"><p>Перевести фото</p><span>Сделать фото</span><span>Выбрать из Фото</span></div></div>
+<div class="sd-out"><p class="sd-tr"><label for="sp1" class="sd-hl h1">Could you recommend</label> a good coffee shop <label for="sp2" class="sd-hl h2">near here</label>?</p>
+<p class="kd-hint">👆 Нажмите на выделенную фразу, чтобы узнать, что она значит и как её использовать</p>
+<p class="kd-h">Другие варианты</p><div class="kd-row"><span class="kd-tag">Разговорный</span><span class="kd-txt">Know any good coffee shops around here?</span><span class="kd-play" aria-hidden="true">🔊</span></div><div class="kd-row"><span class="kd-tag">Вежливый</span><span class="kd-txt">Would you happen to know a good coffee shop nearby?</span><span class="kd-play" aria-hidden="true">🔊</span></div><div class="kd-row"><span class="kd-tag">Краткий</span><span class="kd-txt">Any good coffee shops nearby?</span><span class="kd-play" aria-hidden="true">🔊</span></div></div>
+<div class="sd-sheet s1"><label for="sp0" class="sd-x" aria-label="×">×</label>
+<p class="sd-ph">Could you recommend</p>
+<p class="sd-k">Значение</p><p class="sd-v">Не могли бы вы порекомендовать …?</p>
+<p class="sd-k">Пример</p><div class="sd-ex"><span>Could you recommend a good place for dinner?</span><small>Не могли бы вы порекомендовать хорошее место для ужина?</small></div>
+<div class="sd-btns"><label for="sd-save1" class="sd-save">Сохранить как карточку</label><span class="sd-say">🔊 Озвучить</span></div>
+<p class="sd-toast">✓ Сохранено в «Выученные фразы»</p>
+<p class="sd-note">Текст написан AI и может содержать ошибки.</p></div><div class="sd-sheet s2"><label for="sp0" class="sd-x" aria-label="×">×</label>
+<p class="sd-ph">near here</p>
+<p class="sd-k">Значение</p><p class="sd-v">поблизости</p>
+<p class="sd-k">Пример</p><div class="sd-ex"><span>Is there a pharmacy near here?</span><small>Есть ли здесь поблизости аптека?</small></div>
+<div class="sd-btns"><label for="sd-save2" class="sd-save">Сохранить как карточку</label><span class="sd-say">🔊 Озвучить</span></div>
+<p class="sd-toast">✓ Сохранено в «Выученные фразы»</p>
+<p class="sd-note">Текст написан AI и может содержать ошибки.</p></div>
+</div></div><figcaption class="h2-cap">▲ Попробуйте: нажмите на камеру, затем на выделенную фразу.</figcaption></figure>
 </div></section>
 <section class="h2-feat tone-2" id="offline"><div class="wrap h2-feat-grid">
 <div class="h2-feat-text">
@@ -176,8 +198,8 @@
 <section class="h2-plans"><div class="wrap">
 <h2>Бесплатная версия и Pro</h2>
 <div class="h2-plan-grid">
-<div class="h2-plan"><h3>Бесплатно</h3><ul><li>Разговор лицом к лицу</li><li>Ввод текста и показ на весь экран</li><li>Клавиатура-переводчик (варианты от ИИ — с собственным ключом ИИ)</li><li>Варианты от ИИ в клавиатуре: 10 в день</li><li>Поиск слов в клавиатуре</li><li>Офлайн-перевод</li><li>Карточки для путешествий и 3 собственные карточки</li><li>Повторение своих карточек с ежедневной целью и напоминанием</li><li>Небольшой рекламный баннер (после короткого видео 15 минут без рекламы)</li></ul></div>
-<div class="h2-plan pro"><h3>Pro</h3><ul><li>Неограниченное число своих карточек и наборов</li><li>Полная история переводов</li><li>Без рекламы</li><li>Неограниченное число вариантов от ИИ в клавиатуре</li><li>Краткое содержание каждого разговора от ИИ (с собственным ключом ИИ)</li></ul><p class="small">Подписка на неделю или месяц либо разовая покупка.</p></div>
+<div class="h2-plan"><h3>Бесплатно</h3><ul><li>Разговор лицом к лицу</li><li>Ввод текста и показ на весь экран</li><li>Перевод фото</li><li>Клавиатура-переводчик (варианты от ИИ — с собственным ключом ИИ)</li><li>Варианты от ИИ и ключевые фразы: 10 в день (вкладка «Перевод» и клавиатура вместе)</li><li>Поиск слов в клавиатуре</li><li>Офлайн-перевод</li><li>Карточки для путешествий и 3 собственные карточки</li><li>Повторение своих карточек с ежедневной целью и напоминанием</li><li>Небольшой рекламный баннер (после короткого видео 15 минут без рекламы)</li></ul></div>
+<div class="h2-plan pro"><h3>Pro</h3><ul><li>Неограниченное число своих карточек и наборов</li><li>Полная история переводов</li><li>Без рекламы</li><li>Неограниченное число вариантов от ИИ и ключевых фраз</li><li>Краткое содержание каждого разговора от ИИ (с собственным ключом ИИ)</li></ul><p class="small">Подписка на неделю или месяц либо разовая покупка.</p></div>
 </div>
 </div></section>
 <section class="h2-cta"><div class="wrap">

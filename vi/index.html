@@ -42,7 +42,7 @@
 <link rel="alternate" hreflang="x-default" href="https://sonaorbit.app/konjac/">
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/icon-32.png">
 <link rel="apple-touch-icon" href="../assets/icon-180.png">
-<link rel="stylesheet" href="../assets/style.css?v=e5799088">
+<link rel="stylesheet" href="../assets/style.css?v=1939dceb">
 <script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/konjac/*"},{"not":{"selector_matches":"[download],[target=_blank],.no-prerender"}}]},"eagerness":"moderate"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "Thạch Phiên Dịch", "description": "Thạch Phiên Dịch là ứng dụng dịch cho iPhone, dành cho du lịch và công việc: hội thoại trực tiếp, dịch văn bản và thẻ câu riêng của bạn. Mọi nội dung đều được dịch ngay trên iPhone, kể cả khi không có mạng. Không cần tạo tài khoản.", "operatingSystem": "iOS", "applicationCategory": "TravelApplication", "inLanguage": "vi", "url": "https://sonaorbit.app/konjac/vi/", "image": "https://sonaorbit.app/konjac/assets/icon-512.png", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Sona Orbit"}, "downloadUrl": "https://apps.apple.com/app/id6827317482"}</script>
 </head>
@@ -104,13 +104,35 @@
 </div></section>
 <section class="h2-feat tone-1" id="type"><div class="wrap h2-feat-grid flip">
 <div class="h2-feat-text">
-<p class="h2-kicker">Nhập văn bản</p>
-<h2>Không nói ra tiếng được? Hãy gõ.</h2>
-<p class="h2-body">Ở nơi yên tĩnh, hoặc khi người kia nói quá nhanh, bạn cứ gõ. Bạn có thể phóng bản dịch ra toàn màn hình và đưa cho họ xem.</p>
-<ul class="h2-points"><li>Sao chép hoặc cho đọc to</li><li>Đổi chỗ hai ngôn ngữ chỉ với một lần nhấn</li></ul>
+<p class="h2-kicker">Dịch</p>
+<h2>Gõ hoặc chụp ảnh, rồi học thêm một câu</h2>
+<p class="h2-body">Ở tab Dịch, hãy gõ một câu, hoặc chạm vào biểu tượng máy ảnh ở góc ô nhập để Chụp ảnh hoặc Chọn từ Ảnh. Chữ trong ảnh được đọc ngay trên iPhone và đưa vào ô nhập; ảnh không được lưu lại. Sau khi dịch, 2–3 cụm từ đáng học sẽ được đánh dấu. Chạm vào một cụm để xem Ý nghĩa, nghe phát âm, đọc Ví dụ và Lưu thành thẻ để luyện tập. Ngay bên dưới là các cách nói thân mật, lịch sự và ngắn gọn. Cụm từ chính và Cách nói khác cần Apple Intelligence hoặc khóa AI của riêng bạn; ở bản miễn phí, bạn chạm một nút để nhận, 10 lần mỗi ngày (dùng chung với bàn phím), còn Pro không giới hạn. Nếu không có AI, danh sách Từng từ một sẽ hiện thay thế.</p>
+<ul class="h2-points"><li>Dịch từ ảnh dùng được ngoại tuyến sau khi đã tải các ngôn ngữ</li><li>Ý nghĩa lấy từ bản dịch trên thiết bị của Apple; ví dụ do AI viết</li><li>Các câu đã lưu nằm trong bộ “Câu đã học” và không tính vào 3 thẻ miễn phí</li><li>Hiển thị bản dịch toàn màn hình, sao chép hoặc nghe đọc</li></ul>
 
 </div>
-<figure class="h2-shot"><div class="h2-stage"><div class="phone solo"><img src="../assets/shots/vi/text.webp" alt="Không nói ra tiếng được? Hãy gõ." width="640" height="1391" loading="lazy" decoding="async"></div></div><figcaption class="h2-cap">▲ Gõ một câu rồi nhấn Dịch.</figcaption></figure>
+<figure class="h2-shot"><div class="h2-stage"><div class="sdemo" role="group" aria-label="Dịch">
+<input type="checkbox" id="sd-cam" class="kd-in sd-cam-in">
+<input type="radio" name="sp" id="sp0" class="kd-in sp0" checked><input type="radio" name="sp" id="sp1" class="kd-in sp1"><input type="radio" name="sp" id="sp2" class="kd-in sp2">
+<input type="checkbox" id="sd-save1" class="kd-in sv1"><input type="checkbox" id="sd-save2" class="kd-in sv2">
+<div class="sd-in"><p class="sd-src">Bạn có thể giới thiệu một quán cà phê ngon gần đây không?</p><label for="sd-cam" class="sd-cam" title="Dịch từ ảnh">📷</label>
+<div class="sd-menu"><p>Dịch từ ảnh</p><span>Chụp ảnh</span><span>Chọn từ Ảnh</span></div></div>
+<div class="sd-out"><p class="sd-tr"><label for="sp1" class="sd-hl h1">Could you recommend</label> a good coffee shop <label for="sp2" class="sd-hl h2">near here</label>?</p>
+<p class="kd-hint">👆 Chạm vào cụm từ được tô sáng để xem ý nghĩa và cách dùng</p>
+<p class="kd-h">Cách nói khác</p><div class="kd-row"><span class="kd-tag">Thân mật</span><span class="kd-txt">Know any good coffee shops around here?</span><span class="kd-play" aria-hidden="true">🔊</span></div><div class="kd-row"><span class="kd-tag">Lịch sự</span><span class="kd-txt">Would you happen to know a good coffee shop nearby?</span><span class="kd-play" aria-hidden="true">🔊</span></div><div class="kd-row"><span class="kd-tag">Ngắn gọn</span><span class="kd-txt">Any good coffee shops nearby?</span><span class="kd-play" aria-hidden="true">🔊</span></div></div>
+<div class="sd-sheet s1"><label for="sp0" class="sd-x" aria-label="×">×</label>
+<p class="sd-ph">Could you recommend</p>
+<p class="sd-k">Ý nghĩa</p><p class="sd-v">Bạn có thể giới thiệu … không?</p>
+<p class="sd-k">Ví dụ</p><div class="sd-ex"><span>Could you recommend a good place for dinner?</span><small>Bạn có thể giới thiệu một nơi ăn tối ngon không?</small></div>
+<div class="sd-btns"><label for="sd-save1" class="sd-save">Lưu thành thẻ</label><span class="sd-say">🔊 Đọc to</span></div>
+<p class="sd-toast">✓ Đã lưu vào Câu đã học</p>
+<p class="sd-note">Do AI viết, có thể có sai sót.</p></div><div class="sd-sheet s2"><label for="sp0" class="sd-x" aria-label="×">×</label>
+<p class="sd-ph">near here</p>
+<p class="sd-k">Ý nghĩa</p><p class="sd-v">gần đây</p>
+<p class="sd-k">Ví dụ</p><div class="sd-ex"><span>Is there a pharmacy near here?</span><small>Gần đây có hiệu thuốc không?</small></div>
+<div class="sd-btns"><label for="sd-save2" class="sd-save">Lưu thành thẻ</label><span class="sd-say">🔊 Đọc to</span></div>
+<p class="sd-toast">✓ Đã lưu vào Câu đã học</p>
+<p class="sd-note">Do AI viết, có thể có sai sót.</p></div>
+</div></div><figcaption class="h2-cap">▲ Thử xem: chạm vào máy ảnh, rồi chạm một cụm từ được đánh dấu.</figcaption></figure>
 </div></section>
 <section class="h2-feat tone-2" id="offline"><div class="wrap h2-feat-grid">
 <div class="h2-feat-text">
@@ -176,8 +198,8 @@
 <section class="h2-plans"><div class="wrap">
 <h2>Miễn phí và Pro</h2>
 <div class="h2-plan-grid">
-<div class="h2-plan"><h3>Miễn phí</h3><ul><li>Hội thoại trực tiếp</li><li>Gõ văn bản và hiển thị toàn màn hình</li><li>Bàn phím dịch với các bản thay thế do AI gợi ý</li><li>Bản thay thế do AI gợi ý trên bàn phím: 10 mỗi ngày</li><li>Tra từ ngay trên bàn phím</li><li>Dịch ngoại tuyến</li><li>Thẻ du lịch và 3 thẻ của riêng bạn</li><li>Ôn tập thẻ của bạn với mục tiêu hằng ngày và lời nhắc</li><li>Có biểu ngữ quảng cáo nhỏ (xem một video ngắn để không có quảng cáo trong 15 phút)</li></ul></div>
-<div class="h2-plan pro"><h3>Pro</h3><ul><li>Không giới hạn thẻ và bộ thẻ tùy chỉnh</li><li>Toàn bộ lịch sử dịch</li><li>Không quảng cáo</li><li>Không giới hạn bản thay thế do AI gợi ý trên bàn phím</li><li>Tóm tắt AI cho từng cuộc hội thoại</li></ul><p class="small">Theo tuần, theo tháng hoặc mua một lần.</p></div>
+<div class="h2-plan"><h3>Miễn phí</h3><ul><li>Hội thoại trực tiếp</li><li>Gõ văn bản và hiển thị toàn màn hình</li><li>Dịch từ ảnh</li><li>Bàn phím dịch với các bản thay thế do AI gợi ý</li><li>Bản thay thế do AI gợi ý và cụm từ chính: 10 mỗi ngày (tab Dịch và bàn phím dùng chung)</li><li>Tra từ ngay trên bàn phím</li><li>Dịch ngoại tuyến</li><li>Thẻ du lịch và 3 thẻ của riêng bạn</li><li>Ôn tập thẻ của bạn với mục tiêu hằng ngày và lời nhắc</li><li>Có biểu ngữ quảng cáo nhỏ (xem một video ngắn để không có quảng cáo trong 15 phút)</li></ul></div>
+<div class="h2-plan pro"><h3>Pro</h3><ul><li>Không giới hạn thẻ và bộ thẻ tùy chỉnh</li><li>Toàn bộ lịch sử dịch</li><li>Không quảng cáo</li><li>Không giới hạn bản thay thế do AI gợi ý và cụm từ chính</li><li>Tóm tắt AI cho từng cuộc hội thoại</li></ul><p class="small">Theo tuần, theo tháng hoặc mua một lần.</p></div>
 </div>
 </div></section>
 <section class="h2-cta"><div class="wrap">

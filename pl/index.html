@@ -42,7 +42,7 @@
 <link rel="alternate" hreflang="x-default" href="https://sonaorbit.app/konjac/">
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/icon-32.png">
 <link rel="apple-touch-icon" href="../assets/icon-180.png">
-<link rel="stylesheet" href="../assets/style.css?v=e5799088">
+<link rel="stylesheet" href="../assets/style.css?v=1939dceb">
 <script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/konjac/*"},{"not":{"selector_matches":"[download],[target=_blank],.no-prerender"}}]},"eagerness":"moderate"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "Galaretka Tłumacz", "description": "Galaretka Tłumacz to tłumacz na iPhone'a w podróży i w pracy: rozmowa twarzą w twarz, tłumaczenie tekstu i własne karty z frazami. Wszystko tłumaczy się na Twoim iPhonie, nawet offline. Bez zakładania konta.", "operatingSystem": "iOS", "applicationCategory": "TravelApplication", "inLanguage": "pl", "url": "https://sonaorbit.app/konjac/pl/", "image": "https://sonaorbit.app/konjac/assets/icon-512.png", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Sona Orbit"}, "downloadUrl": "https://apps.apple.com/app/id6827317482"}</script>
 </head>
@@ -104,13 +104,35 @@
 </div></section>
 <section class="h2-feat tone-1" id="type"><div class="wrap h2-feat-grid flip">
 <div class="h2-feat-text">
-<p class="h2-kicker">Pisanie</p>
-<h2>Nie możesz mówić głośno? Wpisz tekst.</h2>
-<p class="h2-body">W cichym miejscu albo gdy rozmówca mówi zbyt szybko, po prostu wpisz tekst. Tłumaczenie możesz wyświetlić na całym ekranie i pokazać rozmówcy.</p>
-<ul class="h2-points"><li>Skopiuj tłumaczenie albo odsłuchaj je na głos</li><li>Zamień oba języki jednym stuknięciem</li></ul>
+<p class="h2-kicker">Tłumacz</p>
+<h2>Wpisz lub zrób zdjęcie, a potem naucz się zwrotu</h2>
+<p class="h2-body">W zakładce Tłumacz wpisz zdanie albo stuknij aparat w rogu pola, aby zrobić zdjęcie lub wybrać je ze Zdjęć. Tekst ze zdjęcia jest odczytywany na iPhonie i trafia do pola, a zdjęcie nie jest zachowywane. Po przetłumaczeniu wyróżnione są 2–3 zwroty warte nauki. Stuknij jeden, aby zobaczyć jego znaczenie, usłyszeć go, przeczytać przykład i zapisać jako kartę do ćwiczeń. Wersje potoczna, grzeczna i krótka są tuż poniżej. Kluczowe zwroty i inne wersje wymagają Apple Intelligence lub własnego klucza AI; w wersji bezpłatnej pojawiają się po stuknięciu przycisku, 10 razy dziennie łącznie z klawiaturą, a Pro nie ma limitu. Bez AI zamiast tego pojawia się lista „Słowo po słowie”.</p>
+<ul class="h2-points"><li>Tłumaczenie zdjęć działa offline po pobraniu języków</li><li>Znaczenie pochodzi z tłumaczenia na urządzeniu od Apple; przykład pisze AI</li><li>Zapisane zwroty trafiają do zestawu „Poznane zwroty” i nie wliczają się do 3 bezpłatnych kart</li><li>Wyświetl tłumaczenie na pełnym ekranie, skopiuj je lub odsłuchaj</li></ul>
 
 </div>
-<figure class="h2-shot"><div class="h2-stage"><div class="phone solo"><img src="../assets/shots/pl/text.webp" alt="Nie możesz mówić głośno? Wpisz tekst." width="640" height="1391" loading="lazy" decoding="async"></div></div><figcaption class="h2-cap">▲ Wpisz zdanie i stuknij „Tłumacz”.</figcaption></figure>
+<figure class="h2-shot"><div class="h2-stage"><div class="sdemo" role="group" aria-label="Tłumacz">
+<input type="checkbox" id="sd-cam" class="kd-in sd-cam-in">
+<input type="radio" name="sp" id="sp0" class="kd-in sp0" checked><input type="radio" name="sp" id="sp1" class="kd-in sp1"><input type="radio" name="sp" id="sp2" class="kd-in sp2">
+<input type="checkbox" id="sd-save1" class="kd-in sv1"><input type="checkbox" id="sd-save2" class="kd-in sv2">
+<div class="sd-in"><p class="sd-src">Czy możesz polecić dobrą kawiarnię w pobliżu?</p><label for="sd-cam" class="sd-cam" title="Przetłumacz zdjęcie">📷</label>
+<div class="sd-menu"><p>Przetłumacz zdjęcie</p><span>Zrób zdjęcie</span><span>Wybierz ze Zdjęć</span></div></div>
+<div class="sd-out"><p class="sd-tr"><label for="sp1" class="sd-hl h1">Could you recommend</label> a good coffee shop <label for="sp2" class="sd-hl h2">near here</label>?</p>
+<p class="kd-hint">👆 Dotknij wyróżnionego zwrotu, aby zobaczyć jego znaczenie i sposób użycia</p>
+<p class="kd-h">Inne sposoby powiedzenia tego</p><div class="kd-row"><span class="kd-tag">Swobodnie</span><span class="kd-txt">Know any good coffee shops around here?</span><span class="kd-play" aria-hidden="true">🔊</span></div><div class="kd-row"><span class="kd-tag">Uprzejmie</span><span class="kd-txt">Would you happen to know a good coffee shop nearby?</span><span class="kd-play" aria-hidden="true">🔊</span></div><div class="kd-row"><span class="kd-tag">Krótko</span><span class="kd-txt">Any good coffee shops nearby?</span><span class="kd-play" aria-hidden="true">🔊</span></div></div>
+<div class="sd-sheet s1"><label for="sp0" class="sd-x" aria-label="×">×</label>
+<p class="sd-ph">Could you recommend</p>
+<p class="sd-k">Znaczenie</p><p class="sd-v">Czy możesz polecić …?</p>
+<p class="sd-k">Przykład</p><div class="sd-ex"><span>Could you recommend a good place for dinner?</span><small>Czy możesz polecić dobre miejsce na kolację?</small></div>
+<div class="sd-btns"><label for="sd-save1" class="sd-save">Zapisz jako kartę</label><span class="sd-say">🔊 Odczytaj</span></div>
+<p class="sd-toast">✓ Zapisano w „Poznane zwroty”</p>
+<p class="sd-note">Napisane przez AI; może zawierać błędy.</p></div><div class="sd-sheet s2"><label for="sp0" class="sd-x" aria-label="×">×</label>
+<p class="sd-ph">near here</p>
+<p class="sd-k">Znaczenie</p><p class="sd-v">w pobliżu</p>
+<p class="sd-k">Przykład</p><div class="sd-ex"><span>Is there a pharmacy near here?</span><small>Czy jest tu w pobliżu apteka?</small></div>
+<div class="sd-btns"><label for="sd-save2" class="sd-save">Zapisz jako kartę</label><span class="sd-say">🔊 Odczytaj</span></div>
+<p class="sd-toast">✓ Zapisano w „Poznane zwroty”</p>
+<p class="sd-note">Napisane przez AI; może zawierać błędy.</p></div>
+</div></div><figcaption class="h2-cap">▲ Wypróbuj: stuknij aparat, a potem wyróżniony zwrot.</figcaption></figure>
 </div></section>
 <section class="h2-feat tone-2" id="offline"><div class="wrap h2-feat-grid">
 <div class="h2-feat-text">
@@ -176,8 +198,8 @@
 <section class="h2-plans"><div class="wrap">
 <h2>Wersja bezpłatna i Pro</h2>
 <div class="h2-plan-grid">
-<div class="h2-plan"><h3>Bezpłatna</h3><ul><li>Rozmowa twarzą w twarz</li><li>Pisanie i wyświetlanie na pełnym ekranie</li><li>Klawiatura tłumacza (alternatywy AI z własnym kluczem AI)</li><li>Alternatywy AI w klawiaturze: 10 dziennie</li><li>Wyszukiwanie słów w klawiaturze</li><li>Tłumaczenie offline</li><li>Karty podróżne i 3 własne karty</li><li>Ćwicz z własnymi kartami, korzystając z dziennego celu i przypomnienia</li><li>Mały baner reklamowy (obejrzyj krótki film, a przez 15 minut nie zobaczysz reklam)</li></ul></div>
-<div class="h2-plan pro"><h3>Pro</h3><ul><li>Nieograniczona liczba własnych kart i zestawów</li><li>Pełna historia tłumaczeń</li><li>Bez reklam</li><li>Nieograniczona liczba alternatyw AI w klawiaturze</li><li>Podsumowanie AI każdej rozmowy (z własnym kluczem AI)</li></ul><p class="small">Subskrypcja tygodniowa, miesięczna lub jednorazowy zakup.</p></div>
+<div class="h2-plan"><h3>Bezpłatna</h3><ul><li>Rozmowa twarzą w twarz</li><li>Pisanie i wyświetlanie na pełnym ekranie</li><li>Tłumaczenie zdjęć</li><li>Klawiatura tłumacza (alternatywy AI z własnym kluczem AI)</li><li>Alternatywy AI i kluczowe zwroty: 10 dziennie (zakładka Tłumacz i klawiatura łącznie)</li><li>Wyszukiwanie słów w klawiaturze</li><li>Tłumaczenie offline</li><li>Karty podróżne i 3 własne karty</li><li>Ćwicz z własnymi kartami, korzystając z dziennego celu i przypomnienia</li><li>Mały baner reklamowy (obejrzyj krótki film, a przez 15 minut nie zobaczysz reklam)</li></ul></div>
+<div class="h2-plan pro"><h3>Pro</h3><ul><li>Nieograniczona liczba własnych kart i zestawów</li><li>Pełna historia tłumaczeń</li><li>Bez reklam</li><li>Nieograniczona liczba alternatyw AI i kluczowych zwrotów</li><li>Podsumowanie AI każdej rozmowy (z własnym kluczem AI)</li></ul><p class="small">Subskrypcja tygodniowa, miesięczna lub jednorazowy zakup.</p></div>
 </div>
 </div></section>
 <section class="h2-cta"><div class="wrap">

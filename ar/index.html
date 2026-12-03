@@ -42,7 +42,7 @@
 <link rel="alternate" hreflang="x-default" href="https://sonaorbit.app/konjac/">
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/icon-32.png">
 <link rel="apple-touch-icon" href="../assets/icon-180.png">
-<link rel="stylesheet" href="../assets/style.css?v=e5799088">
+<link rel="stylesheet" href="../assets/style.css?v=1939dceb">
 <script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/konjac/*"},{"not":{"selector_matches":"[download],[target=_blank],.no-prerender"}}]},"eagerness":"moderate"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "هلام الترجمة", "description": "هلام الترجمة مترجم لهاتف iPhone للسفر والعمل: محادثة وجهًا لوجه، وترجمة نصوص، وبطاقات لعباراتك الخاصة. تتم كل الترجمة على جهاز iPhone حتى بدون اتصال بالإنترنت. لا حاجة إلى حساب.", "operatingSystem": "iOS", "applicationCategory": "TravelApplication", "inLanguage": "ar", "url": "https://sonaorbit.app/konjac/ar/", "image": "https://sonaorbit.app/konjac/assets/icon-512.png", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Sona Orbit"}, "downloadUrl": "https://apps.apple.com/app/id6827317482"}</script>
 </head>
@@ -104,13 +104,35 @@
 </div></section>
 <section class="h2-feat tone-1" id="type"><div class="wrap h2-feat-grid flip">
 <div class="h2-feat-text">
-<p class="h2-kicker">الكتابة</p>
-<h2>لا يمكنك التحدث بصوت عالٍ؟ اكتب.</h2>
-<p class="h2-body">في مكان هادئ، أو عندما يتحدث الطرف الآخر بسرعة، اكتب ما تريد. يمكنك عرض الترجمة بملء الشاشة ورفعها أمامه.</p>
-<ul class="h2-points"><li>انسخها، أو اجعل الجهاز يقرأها بصوت عالٍ</li><li>بدّل اللغتين بنقرة واحدة</li></ul>
+<p class="h2-kicker">ترجمة</p>
+<h2>اكتب أو صوّر، ثم تعلّم عبارة</h2>
+<p class="h2-body">في تبويب «ترجمة» اكتب جملة، أو اضغط على الكاميرا في زاوية المربع لالتقاط صورة أو اختيار واحدة من الصور. يُقرأ النص الموجود في الصورة على جهاز iPhone ويوضع في المربع، ولا يتم الاحتفاظ بالصورة. بعد الترجمة تُميَّز 2–3 عبارات تستحق التعلّم. اضغط على إحداها لترى معناها وتسمعها وتقرأ مثالًا وتحفظها كبطاقة للتدرّب. وتحتها مباشرة الصيغ غير الرسمية والمهذّبة والمختصرة. العبارات الرئيسية والصيغ الأخرى تحتاج إلى Apple Intelligence أو مفتاح الذكاء الاصطناعي الخاص بك. في النسخة المجانية تضغط على زر للحصول عليها، 10 مرات يوميًا بالاشتراك مع لوحة المفاتيح، وفي Pro بلا حد. وبدون الذكاء الاصطناعي تظهر قائمة «كلمة بكلمة» بدلًا منها.</p>
+<ul class="h2-points"><li>ترجمة الصور تعمل بدون إنترنت بعد تنزيل اللغات</li><li>المعنى يأتي من ترجمة Apple على الجهاز، والمثال يكتبه الذكاء الاصطناعي</li><li>العبارات المحفوظة تذهب إلى مجموعة «العبارات التي تعلمتها» ولا تُحسب ضمن البطاقات الثلاث المجانية</li><li>اعرض الترجمة بملء الشاشة، أو انسخها، أو استمع إليها</li></ul>
 
 </div>
-<figure class="h2-shot"><div class="h2-stage"><div class="phone solo"><img src="../assets/shots/ar/text.webp" alt="لا يمكنك التحدث بصوت عالٍ؟ اكتب." width="640" height="1391" loading="lazy" decoding="async"></div></div><figcaption class="h2-cap">▲ اكتب جملة واضغط “ترجمة”.</figcaption></figure>
+<figure class="h2-shot"><div class="h2-stage"><div class="sdemo" role="group" aria-label="ترجمة">
+<input type="checkbox" id="sd-cam" class="kd-in sd-cam-in">
+<input type="radio" name="sp" id="sp0" class="kd-in sp0" checked><input type="radio" name="sp" id="sp1" class="kd-in sp1"><input type="radio" name="sp" id="sp2" class="kd-in sp2">
+<input type="checkbox" id="sd-save1" class="kd-in sv1"><input type="checkbox" id="sd-save2" class="kd-in sv2">
+<div class="sd-in"><p class="sd-src">هل يمكنك أن توصي بمقهى جيد قريب من هنا؟</p><label for="sd-cam" class="sd-cam" title="ترجمة صورة">📷</label>
+<div class="sd-menu"><p>ترجمة صورة</p><span>التقاط صورة</span><span>اختيار من الصور</span></div></div>
+<div class="sd-out"><p class="sd-tr"><label for="sp1" class="sd-hl h1">Could you recommend</label> a good coffee shop <label for="sp2" class="sd-hl h2">near here</label>?</p>
+<p class="kd-hint">👆 اضغط على عبارة مميّزة لمعرفة معناها وكيفية استخدامها</p>
+<p class="kd-h">طرق أخرى للتعبير</p><div class="kd-row"><span class="kd-tag">غير رسمية</span><span class="kd-txt">Know any good coffee shops around here?</span><span class="kd-play" aria-hidden="true">🔊</span></div><div class="kd-row"><span class="kd-tag">مهذبة</span><span class="kd-txt">Would you happen to know a good coffee shop nearby?</span><span class="kd-play" aria-hidden="true">🔊</span></div><div class="kd-row"><span class="kd-tag">مختصرة</span><span class="kd-txt">Any good coffee shops nearby?</span><span class="kd-play" aria-hidden="true">🔊</span></div></div>
+<div class="sd-sheet s1"><label for="sp0" class="sd-x" aria-label="×">×</label>
+<p class="sd-ph">Could you recommend</p>
+<p class="sd-k">المعنى</p><p class="sd-v">هل يمكنك أن توصي بـ…؟</p>
+<p class="sd-k">مثال</p><div class="sd-ex"><span>Could you recommend a good place for dinner?</span><small>هل يمكنك أن توصي بمكان جيد للعشاء؟</small></div>
+<div class="sd-btns"><label for="sd-save1" class="sd-save">حفظ كبطاقة</label><span class="sd-say">🔊 نطق</span></div>
+<p class="sd-toast">✓ تم الحفظ في «العبارات التي تعلمتها»</p>
+<p class="sd-note">كُتب بواسطة الذكاء الاصطناعي وقد يحتوي على أخطاء.</p></div><div class="sd-sheet s2"><label for="sp0" class="sd-x" aria-label="×">×</label>
+<p class="sd-ph">near here</p>
+<p class="sd-k">المعنى</p><p class="sd-v">قريب من هنا</p>
+<p class="sd-k">مثال</p><div class="sd-ex"><span>Is there a pharmacy near here?</span><small>هل توجد صيدلية قريبة من هنا؟</small></div>
+<div class="sd-btns"><label for="sd-save2" class="sd-save">حفظ كبطاقة</label><span class="sd-say">🔊 نطق</span></div>
+<p class="sd-toast">✓ تم الحفظ في «العبارات التي تعلمتها»</p>
+<p class="sd-note">كُتب بواسطة الذكاء الاصطناعي وقد يحتوي على أخطاء.</p></div>
+</div></div><figcaption class="h2-cap">▲ جرّب: اضغط على الكاميرا، ثم على عبارة مميّزة.</figcaption></figure>
 </div></section>
 <section class="h2-feat tone-2" id="offline"><div class="wrap h2-feat-grid">
 <div class="h2-feat-text">
@@ -176,8 +198,8 @@
 <section class="h2-plans"><div class="wrap">
 <h2>مجاني وPro</h2>
 <div class="h2-plan-grid">
-<div class="h2-plan"><h3>مجاني</h3><ul><li>محادثة وجهًا لوجه</li><li>الكتابة والعرض بملء الشاشة</li><li>لوحة مفاتيح الترجمة (صيغ بديلة بالذكاء الاصطناعي باستخدام مفتاحك الخاص)</li><li>صيغ بديلة بالذكاء الاصطناعي في لوحة المفاتيح: 10 يوميًا</li><li>البحث عن الكلمات في لوحة المفاتيح</li><li>الترجمة بدون إنترنت</li><li>بطاقات السفر و3 بطاقات من إنشائك</li><li>تدرّب باستخدام بطاقاتك، مع هدف يومي وتذكير</li><li>إعلان صغير على شكل شريط (شاهد فيديو قصيرًا لتحصل على 15 دقيقة بدون إعلانات)</li></ul></div>
-<div class="h2-plan pro"><h3>Pro</h3><ul><li>بطاقات ومجموعات مخصصة بلا حدود</li><li>سجل الترجمة كاملًا</li><li>بدون إعلانات</li><li>صيغ بديلة بالذكاء الاصطناعي بلا حدود في لوحة المفاتيح</li><li>ملخص بالذكاء الاصطناعي لكل محادثة (باستخدام مفتاحك الخاص)</li></ul><p class="small">أسبوعي أو شهري أو شراء لمرة واحدة.</p></div>
+<div class="h2-plan"><h3>مجاني</h3><ul><li>محادثة وجهًا لوجه</li><li>الكتابة والعرض بملء الشاشة</li><li>ترجمة الصور</li><li>لوحة مفاتيح الترجمة (صيغ بديلة بالذكاء الاصطناعي باستخدام مفتاحك الخاص)</li><li>صيغ بديلة وعبارات رئيسية بالذكاء الاصطناعي: 10 يوميًا (تبويب «ترجمة» ولوحة المفاتيح معًا)</li><li>البحث عن الكلمات في لوحة المفاتيح</li><li>الترجمة بدون إنترنت</li><li>بطاقات السفر و3 بطاقات من إنشائك</li><li>تدرّب باستخدام بطاقاتك، مع هدف يومي وتذكير</li><li>إعلان صغير على شكل شريط (شاهد فيديو قصيرًا لتحصل على 15 دقيقة بدون إعلانات)</li></ul></div>
+<div class="h2-plan pro"><h3>Pro</h3><ul><li>بطاقات ومجموعات مخصصة بلا حدود</li><li>سجل الترجمة كاملًا</li><li>بدون إعلانات</li><li>صيغ بديلة وعبارات رئيسية بالذكاء الاصطناعي بلا حدود</li><li>ملخص بالذكاء الاصطناعي لكل محادثة (باستخدام مفتاحك الخاص)</li></ul><p class="small">أسبوعي أو شهري أو شراء لمرة واحدة.</p></div>
 </div>
 </div></section>
 <section class="h2-cta"><div class="wrap">

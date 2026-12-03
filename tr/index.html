@@ -42,7 +42,7 @@
 <link rel="alternate" hreflang="x-default" href="https://sonaorbit.app/konjac/">
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/icon-32.png">
 <link rel="apple-touch-icon" href="../assets/icon-180.png">
-<link rel="stylesheet" href="../assets/style.css?v=e5799088">
+<link rel="stylesheet" href="../assets/style.css?v=1939dceb">
 <script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/konjac/*"},{"not":{"selector_matches":"[download],[target=_blank],.no-prerender"}}]},"eagerness":"moderate"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "Çeviri Jölesi", "description": "Çeviri Jölesi, seyahat ve iş için geliştirilmiş bir iPhone çevirmenidir: yüz yüze sohbet, metin çevirisi ve kendi cümle kartların. Her şey iPhone'unda çevrilir, internet olmadan bile. Hesap gerekmez.", "operatingSystem": "iOS", "applicationCategory": "TravelApplication", "inLanguage": "tr", "url": "https://sonaorbit.app/konjac/tr/", "image": "https://sonaorbit.app/konjac/assets/icon-512.png", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Sona Orbit"}, "downloadUrl": "https://apps.apple.com/app/id6827317482"}</script>
 </head>
@@ -104,13 +104,35 @@
 </div></section>
 <section class="h2-feat tone-1" id="type"><div class="wrap h2-feat-grid flip">
 <div class="h2-feat-text">
-<p class="h2-kicker">Yazarak çeviri</p>
-<h2>Sesli konuşamıyor musunuz? Yazın.</h2>
-<p class="h2-body">Sessiz bir yerdeyseniz ya da karşınızdaki çok hızlı konuşuyorsa yazmanız yeterli. Çeviriyi tüm ekrana yayıp karşınızdakine gösterebilirsiniz.</p>
-<ul class="h2-points"><li>Kopyalayabilir veya sesli okutabilirsiniz</li><li>İki dili tek dokunuşla değiştirebilirsiniz</li></ul>
+<p class="h2-kicker">Çevir</p>
+<h2>Yazın ya da fotoğrafını çekin, sonra bir ifade öğrenin</h2>
+<p class="h2-body">Çevir sekmesinde bir cümle yazın ya da kutunun köşesindeki kameraya dokunup fotoğraf çekin veya Fotoğraflar&#x27;dan seçin. Fotoğraftaki yazı iPhone&#x27;unuzda okunur ve kutuya yerleştirilir; fotoğraf saklanmaz. Çeviriden sonra öğrenmeye değer 2–3 ifade vurgulanır. Birine dokunursanız Anlamı&#x27;nı görebilir, dinleyebilir, Örnek&#x27;i okuyabilir ve çalışmak için Kart olarak kaydet&#x27;e dokunabilirsiniz. Günlük, kibar ve kısa söyleyişler hemen altında yer alır. Anahtar ifadeler ve başka söyleyiş biçimleri için Apple Intelligence ya da kendi yapay zeka anahtarınız gerekir; ücretsiz sürümde bir düğmeye dokunarak alırsınız, günde 10 kez ve klavyeyle ortak. Pro&#x27;da sınır yoktur. Yapay zeka yoksa bunun yerine Kelime kelime listesi görünür.</p>
+<ul class="h2-points"><li>Diller indirildikten sonra fotoğraf çeviri çevrimdışı da çalışır</li><li>Anlamı, Apple&#x27;ın cihaz üzerindeki çevirisinden gelir; örneği yapay zeka yazar</li><li>Kaydedilen ifadeler “Öğrendiğim ifadeler” destesine gider ve ücretsiz 3 karta sayılmaz</li><li>Çeviriyi tam ekran gösterin, kopyalayın ya da sesli okutun</li></ul>
 
 </div>
-<figure class="h2-shot"><div class="h2-stage"><div class="phone solo"><img src="../assets/shots/tr/text.webp" alt="Sesli konuşamıyor musunuz? Yazın." width="640" height="1391" loading="lazy" decoding="async"></div></div><figcaption class="h2-cap">▲ Bir cümle yazın ve Çevir&#x27;e dokunun.</figcaption></figure>
+<figure class="h2-shot"><div class="h2-stage"><div class="sdemo" role="group" aria-label="Çevir">
+<input type="checkbox" id="sd-cam" class="kd-in sd-cam-in">
+<input type="radio" name="sp" id="sp0" class="kd-in sp0" checked><input type="radio" name="sp" id="sp1" class="kd-in sp1"><input type="radio" name="sp" id="sp2" class="kd-in sp2">
+<input type="checkbox" id="sd-save1" class="kd-in sv1"><input type="checkbox" id="sd-save2" class="kd-in sv2">
+<div class="sd-in"><p class="sd-src">Buraya yakın iyi bir kahve dükkânı önerebilir misiniz?</p><label for="sd-cam" class="sd-cam" title="Fotoğraf çevir">📷</label>
+<div class="sd-menu"><p>Fotoğraf çevir</p><span>Fotoğraf çek</span><span>Fotoğraflar&#x27;dan seç</span></div></div>
+<div class="sd-out"><p class="sd-tr"><label for="sp1" class="sd-hl h1">Could you recommend</label> a good coffee shop <label for="sp2" class="sd-hl h2">near here</label>?</p>
+<p class="kd-hint">👆 Anlamını ve nasıl kullanılacağını görmek için vurgulanan bir ifadeye dokun</p>
+<p class="kd-h">Başka söyleyiş biçimleri</p><div class="kd-row"><span class="kd-tag">Günlük</span><span class="kd-txt">Know any good coffee shops around here?</span><span class="kd-play" aria-hidden="true">🔊</span></div><div class="kd-row"><span class="kd-tag">Kibar</span><span class="kd-txt">Would you happen to know a good coffee shop nearby?</span><span class="kd-play" aria-hidden="true">🔊</span></div><div class="kd-row"><span class="kd-tag">Kısa</span><span class="kd-txt">Any good coffee shops nearby?</span><span class="kd-play" aria-hidden="true">🔊</span></div></div>
+<div class="sd-sheet s1"><label for="sp0" class="sd-x" aria-label="×">×</label>
+<p class="sd-ph">Could you recommend</p>
+<p class="sd-k">Anlamı</p><p class="sd-v">… önerebilir misiniz?</p>
+<p class="sd-k">Örnek</p><div class="sd-ex"><span>Could you recommend a good place for dinner?</span><small>Akşam yemeği için iyi bir yer önerebilir misiniz?</small></div>
+<div class="sd-btns"><label for="sd-save1" class="sd-save">Kart olarak kaydet</label><span class="sd-say">🔊 Sesli oku</span></div>
+<p class="sd-toast">✓ Öğrendiğim ifadelere kaydedildi</p>
+<p class="sd-note">AI tarafından yazıldı; hatalar içerebilir.</p></div><div class="sd-sheet s2"><label for="sp0" class="sd-x" aria-label="×">×</label>
+<p class="sd-ph">near here</p>
+<p class="sd-k">Anlamı</p><p class="sd-v">buraya yakın</p>
+<p class="sd-k">Örnek</p><div class="sd-ex"><span>Is there a pharmacy near here?</span><small>Buraya yakın bir eczane var mı?</small></div>
+<div class="sd-btns"><label for="sd-save2" class="sd-save">Kart olarak kaydet</label><span class="sd-say">🔊 Sesli oku</span></div>
+<p class="sd-toast">✓ Öğrendiğim ifadelere kaydedildi</p>
+<p class="sd-note">AI tarafından yazıldı; hatalar içerebilir.</p></div>
+</div></div><figcaption class="h2-cap">▲ Deneyin: kameraya, sonra vurgulanan bir ifadeye dokunun.</figcaption></figure>
 </div></section>
 <section class="h2-feat tone-2" id="offline"><div class="wrap h2-feat-grid">
 <div class="h2-feat-text">
@@ -176,8 +198,8 @@
 <section class="h2-plans"><div class="wrap">
 <h2>Ücretsiz ve Pro</h2>
 <div class="h2-plan-grid">
-<div class="h2-plan"><h3>Ücretsiz</h3><ul><li>Yüz yüze konuşma</li><li>Yazarak çeviri ve tam ekran gösterim</li><li>Yapay zeka seçenekli çeviri klavyesi</li><li>Klavyede yapay zeka seçenekleri: günde 10</li><li>Klavyede kelime arama</li><li>Çevrimdışı çeviri</li><li>Seyahat kartları ve kendi oluşturduğunuz 3 kart</li><li>Günlük hedef ve hatırlatıcıyla kartlarınızı çalışın</li><li>Küçük banner reklam (kısa bir video izleyerek 15 dakika reklamsız kullanın)</li></ul></div>
-<div class="h2-plan pro"><h3>Pro</h3><ul><li>Sınırsız özel kart ve deste</li><li>Tam çeviri geçmişi</li><li>Reklamsız</li><li>Klavyede sınırsız yapay zeka seçeneği</li><li>Her konuşmanın yapay zeka özeti</li></ul><p class="small">Haftalık, aylık ya da tek seferlik satın alma.</p></div>
+<div class="h2-plan"><h3>Ücretsiz</h3><ul><li>Yüz yüze konuşma</li><li>Yazarak çeviri ve tam ekran gösterim</li><li>Fotoğraf çeviri</li><li>Yapay zeka seçenekli çeviri klavyesi</li><li>Yapay zeka seçenekleri ve anahtar ifadeler: günde 10 (Çevir sekmesi ve klavye birlikte)</li><li>Klavyede kelime arama</li><li>Çevrimdışı çeviri</li><li>Seyahat kartları ve kendi oluşturduğunuz 3 kart</li><li>Günlük hedef ve hatırlatıcıyla kartlarınızı çalışın</li><li>Küçük banner reklam (kısa bir video izleyerek 15 dakika reklamsız kullanın)</li></ul></div>
+<div class="h2-plan pro"><h3>Pro</h3><ul><li>Sınırsız özel kart ve deste</li><li>Tam çeviri geçmişi</li><li>Reklamsız</li><li>Sınırsız yapay zeka seçenekleri ve anahtar ifadeler</li><li>Her konuşmanın yapay zeka özeti</li></ul><p class="small">Haftalık, aylık ya da tek seferlik satın alma.</p></div>
 </div>
 </div></section>
 <section class="h2-cta"><div class="wrap">

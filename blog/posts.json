@@ -1,5 +1,89 @@
 [
  {
+  "slug": "iphone-photo-translation-offline",
+  "date": "2026-12-04",
+  "run": "/Users/johnkeng/Works/自製 Apple APP/官網SEO/部落格/konjac/runs/2026-12-04-iphone-photo-translation-offline",
+  "langs": {
+   "zh-Hant": {
+    "title": "iPhone 拍照翻譯怎麼用？菜單、告示、說明書拍一張就翻，離線也行",
+    "desc": "翻譯蒟蒻的拍照翻譯：在「翻譯」分頁按輸入框右上角的相機鈕，選「拍照」或「從相簿選」。文字在 iPhone 上辨識，照片不儲存；辨識出的字放進輸入框、直接翻好，也能改了再翻。語言下載好就能離線用。",
+    "hero_alt": "小獨角獸在餐廳桌邊舉起手機，對著一張菜單拍照"
+   },
+   "zh-Hans": {
+    "title": "iPhone 拍照翻译怎么用？菜单、告示、说明书拍一张就翻，离线也行",
+    "desc": "翻译蒟蒻的拍照翻译：在“翻译”页面按输入框右上角的相机按钮，选“拍照”或“从相册选取”。文字在 iPhone 上识别，照片不保存；识别出的字放进输入框、直接翻好，也能改了再翻。语言下载好就能离线用。",
+    "hero_alt": "小独角兽在餐厅桌边举起手机，对着一张菜单拍照"
+   },
+   "en": {
+    "title": "iPhone Photo Translation: Menus, Signs, Manuals, Offline Too",
+    "desc": "Snap a photo in Konjac Translate's Translate tab. Text is recognized on your iPhone, the photo isn't saved, and the result is translated right away. Works offline once languages are downloaded.",
+    "hero_alt": "A little unicorn at a restaurant table holding up a phone to photograph a menu"
+   },
+   "es": {
+    "title": "Traducir fotos en el iPhone: menús, carteles y manuales",
+    "desc": "Haz una foto en “Traducir” de Gelatina Traductora. El texto se reconoce en tu iPhone, no se guarda la foto, y se traduce al momento. Funciona sin conexión.",
+    "hero_alt": "Un pequeño unicornio en la mesa de un restaurante sosteniendo un teléfono para fotografiar un menú"
+   },
+   "de": {
+    "title": "iPhone-Fotoübersetzung: Menüs, Schilder, Anleitungen, offline",
+    "desc": "Foto im Übersetzen-Tab von Übersetzungsgelee aufnehmen. Text wird aufs iPhone erkannt, nicht gespeichert, sofort übersetzt. Offline nutzbar nach Download.",
+    "hero_alt": "Ein kleines Einhorn an einem Restauranttisch hält ein Handy hoch, um eine Speisekarte zu fotografieren"
+   },
+   "fr": {
+    "title": "Traduction photo sur iPhone : menus, panneaux, notices, hors ligne",
+    "desc": "Photographiez un menu ou un panneau dans Gelée Traductrice : texte reconnu sur l’iPhone, rien d’enregistré, traduction immédiate. Fonctionne hors ligne.",
+    "hero_alt": "Une petite licorne à une table de restaurant tenant un téléphone pour photographier un menu"
+   },
+   "pt-BR": {
+    "title": "Traduzir foto no iPhone: menus, placas e manuais offline",
+    "desc": "Tire uma foto na aba Traduzir da Gelatina Tradutora. O iPhone reconhece o texto, não salva a foto e traduz na hora. Funciona offline com idiomas baixados.",
+    "hero_alt": "Um pequeno unicórnio em uma mesa de restaurante segurando um celular para fotografar o cardápio"
+   }
+  }
+ },
+ {
+  "slug": "learn-key-phrases-from-translations",
+  "date": "2026-12-04",
+  "run": "/Users/johnkeng/Works/自製 Apple APP/官網SEO/部落格/konjac/runs/2026-12-04-learn-key-phrases-from-translations",
+  "langs": {
+   "zh-Hant": {
+    "title": "翻完順便學一句：翻譯結果標出重點說法，點開看意思、例句，存成卡片",
+    "desc": "翻譯蒟蒻 1.5.0 的「重點說法」：譯文裡 2～3 個值得學的說法會標黃，點開看意思、讀音和例句，可以朗讀、存成卡片進「學到的說法」。同一區還有口語、禮貌、簡短三種 AI 說法；沒有 AI 的 iPhone 改顯示逐詞對照。",
+    "hero_alt": "小獨角獸拿著黃色螢光筆，在一張大紙條上畫重點"
+   },
+   "zh-Hans": {
+    "title": "翻完顺便学一句：翻译结果标出重点短语，点开看意思、例句，存为卡片",
+    "desc": "翻译蒟蒻 1.5.0 的“重点短语”：译文里 2～3 个值得学的短语会高亮，点开看意思、读音和例句，可以朗读、存为卡片进“学到的短语”。同一区还有口语、礼貌、简短三种 AI 说法；没有 AI 的 iPhone 改显示逐词对照。",
+    "hero_alt": "小独角兽拿着黄色荧光笔，在一张大纸条上画重点"
+   },
+   "en": {
+    "title": "Konjac Translate: Learn Key Phrases From Every Translation",
+    "desc": "Konjac Translate 1.5.0 highlights key phrases in translations. Tap for meaning and examples, save as cards. Also get Casual, Polite, or Short AI phrasing.",
+    "hero_alt": "A little unicorn holding a yellow highlighter, marking up a big sheet of paper"
+   },
+   "es": {
+    "title": "Gelatina Traductora: aprende frases clave al traducir",
+    "desc": "Gelatina Traductora 1.5.0 resalta frases clave al traducir. Toca para ver su significado y guárdalas como tarjetas. Elige tono Informal, Cortés o Breve con IA.",
+    "hero_alt": "Un pequeño unicornio sosteniendo un marcador amarillo, resaltando una hoja de papel grande"
+   },
+   "de": {
+    "title": "Übersetzungsgelee: Kernphrasen aus jeder Übersetzung lernen",
+    "desc": "Übersetzungsgelee 1.5.0 markiert Kernphrasen. Tippen zeigt Bedeutung und Beispiel, als Karte sichern. Dazu KI-Varianten: Locker, Höflich, Kurz.",
+    "hero_alt": "Ein kleines Einhorn hält einen gelben Textmarker und markiert ein großes Blatt Papier"
+   },
+   "fr": {
+    "title": "Gelée Traductrice : apprenez des expressions à chaque traduction",
+    "desc": "Gelée Traductrice 1.5.0 surligne des expressions clés à traduire. Touchez pour le sens, l'exemple, enregistrez comme carte. Versions IA Familier, Poli, Court.",
+    "hero_alt": "Une petite licorne tenant un surligneur jaune, en train de surligner une grande feuille de papier"
+   },
+   "pt-BR": {
+    "title": "Gelatina Tradutora: aprenda frases-chave em cada tradução",
+    "desc": "Gelatina Tradutora 1.5.0 destaca frases-chave nas traduções. Toque para ver significado e exemplos, salve como cartão. Veja Informal, Educado ou Curto por IA.",
+    "hero_alt": "Um pequeno unicórnio segurando um marca-texto amarelo, destacando trechos em uma folha grande de papel"
+   }
+  }
+ },
+ {
   "slug": "delete-iphone-translation-languages",
   "date": "2026-12-03",
   "run": "/Users/johnkeng/Works/自製 Apple APP/官網SEO/部落格/konjac/runs/2026-12-03-delete-iphone-translation-languages",

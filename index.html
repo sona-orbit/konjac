@@ -42,7 +42,7 @@
 <link rel="alternate" hreflang="x-default" href="https://sonaorbit.app/konjac/">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/icon-32.png">
 <link rel="apple-touch-icon" href="assets/icon-180.png">
-<link rel="stylesheet" href="assets/style.css?v=e5799088">
+<link rel="stylesheet" href="assets/style.css?v=1939dceb">
 <script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/konjac/*"},{"not":{"selector_matches":"[download],[target=_blank],.no-prerender"}}]},"eagerness":"moderate"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "Konjac Translate", "description": "Konjac Translate is an iPhone translator for travel and work: face-to-face conversation, text translation and your own phrase cards. Everything is translated on your iPhone, even offline. No account needed.", "operatingSystem": "iOS", "applicationCategory": "TravelApplication", "inLanguage": "en", "url": "https://sonaorbit.app/konjac/", "image": "https://sonaorbit.app/konjac/assets/icon-512.png", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Sona Orbit"}, "downloadUrl": "https://apps.apple.com/app/id6827317482"}</script>
 </head>
@@ -104,13 +104,35 @@
 </div></section>
 <section class="h2-feat tone-1" id="type"><div class="wrap h2-feat-grid flip">
 <div class="h2-feat-text">
-<p class="h2-kicker">Typing</p>
-<h2>Can’t speak out loud? Type it.</h2>
-<p class="h2-body">In a quiet place, or when the other person talks too fast, just type. You can make the translation fill the screen and hold it up for them.</p>
-<ul class="h2-points"><li>Copy it, or have it read aloud</li><li>Swap the two languages with one tap</li></ul>
+<p class="h2-kicker">Translate</p>
+<h2>Type it or snap it, then learn a phrase</h2>
+<p class="h2-body">On the Translate tab, type a sentence, or tap the camera in the corner of the box to take a photo or choose one from Photos. The text in the photo is read on your iPhone and placed in the box, and the photo isn’t kept. After translating, 2–3 phrases worth learning are highlighted. Tap one to see its meaning, hear it, read an example and save it as a card to practise. Casual, polite and short versions are right below. Key phrases and other versions need Apple Intelligence or your own AI key; on the free version you tap a button to get them, 10 times a day shared with the keyboard, and Pro has no limit. Without AI, a word-by-word list appears instead.</p>
+<ul class="h2-points"><li>Photo translation works offline once the languages are downloaded</li><li>The meaning comes from Apple’s on-device translation; the example is written by AI</li><li>Saved phrases go to the “Phrases I learned” deck and don’t count toward the 3 free cards</li><li>Show the translation full screen, copy it or have it read aloud</li></ul>
 
 </div>
-<figure class="h2-shot"><div class="h2-stage"><div class="phone solo"><img src="assets/shots/en/text.webp" alt="Can’t speak out loud? Type it." width="640" height="1391" loading="lazy" decoding="async"></div></div><figcaption class="h2-cap">▲ Type a sentence and tap Translate.</figcaption></figure>
+<figure class="h2-shot"><div class="h2-stage"><div class="sdemo" role="group" aria-label="Translate">
+<input type="checkbox" id="sd-cam" class="kd-in sd-cam-in">
+<input type="radio" name="sp" id="sp0" class="kd-in sp0" checked><input type="radio" name="sp" id="sp1" class="kd-in sp1"><input type="radio" name="sp" id="sp2" class="kd-in sp2">
+<input type="checkbox" id="sd-save1" class="kd-in sv1"><input type="checkbox" id="sd-save2" class="kd-in sv2">
+<div class="sd-in"><p class="sd-src">Could you recommend a good coffee shop near here?</p><label for="sd-cam" class="sd-cam" title="Translate a photo">📷</label>
+<div class="sd-menu"><p>Translate a photo</p><span>Take photo</span><span>Choose from Photos</span></div></div>
+<div class="sd-out"><p class="sd-tr"><label for="sp2" class="sd-hl h2">この近く</label>で<label for="sp1" class="sd-hl h1">おすすめ</label>のカフェはありますか？</p>
+<p class="kd-hint">👆 Tap a highlighted phrase to see what it means and how to use it</p>
+<p class="kd-h">Other ways to say it</p><div class="kd-row"><span class="kd-tag">Casual</span><span class="kd-txt">この辺でいいカフェ知ってる？</span><span class="kd-play" aria-hidden="true">🔊</span></div><div class="kd-row"><span class="kd-tag">Polite</span><span class="kd-txt">この近くでおすすめのカフェを教えていただけますか？</span><span class="kd-play" aria-hidden="true">🔊</span></div><div class="kd-row"><span class="kd-tag">Short</span><span class="kd-txt">近くにいいカフェある？</span><span class="kd-play" aria-hidden="true">🔊</span></div></div>
+<div class="sd-sheet s1"><label for="sp0" class="sd-x" aria-label="×">×</label>
+<p class="sd-ph">おすすめ</p><p class="sd-read">osusume</p>
+<p class="sd-k">Meaning</p><p class="sd-v">recommended</p>
+<p class="sd-k">Example</p><div class="sd-ex"><span>おすすめの料理はありますか？</span><small>Do you have any dishes you’d recommend?</small></div>
+<div class="sd-btns"><label for="sd-save1" class="sd-save">Save as card</label><span class="sd-say">🔊 Speak</span></div>
+<p class="sd-toast">✓ Saved to Phrases I learned</p>
+<p class="sd-note">Written by AI; it may contain mistakes.</p></div><div class="sd-sheet s2"><label for="sp0" class="sd-x" aria-label="×">×</label>
+<p class="sd-ph">この近く</p><p class="sd-read">kono chikaku</p>
+<p class="sd-k">Meaning</p><p class="sd-v">near here</p>
+<p class="sd-k">Example</p><div class="sd-ex"><span>この近くに薬局はありますか？</span><small>Is there a pharmacy near here?</small></div>
+<div class="sd-btns"><label for="sd-save2" class="sd-save">Save as card</label><span class="sd-say">🔊 Speak</span></div>
+<p class="sd-toast">✓ Saved to Phrases I learned</p>
+<p class="sd-note">Written by AI; it may contain mistakes.</p></div>
+</div></div><figcaption class="h2-cap">▲ Try it: tap the camera, then a highlighted phrase.</figcaption></figure>
 </div></section>
 <section class="h2-feat tone-2" id="offline"><div class="wrap h2-feat-grid">
 <div class="h2-feat-text">
@@ -176,8 +198,8 @@
 <section class="h2-plans"><div class="wrap">
 <h2>Free and Pro</h2>
 <div class="h2-plan-grid">
-<div class="h2-plan"><h3>Free</h3><ul><li>Face-to-face conversation</li><li>Typing and full-screen display</li><li>Translation keyboard with AI alternatives</li><li>Keyboard AI alternatives: 10 a day</li><li>Word lookup in the keyboard</li><li>Offline translation</li><li>Travel cards and 3 cards of your own</li><li>Practise your cards, with a daily goal and reminder</li><li>Small banner ad (watch a short video for 15 ad-free minutes)</li></ul></div>
-<div class="h2-plan pro"><h3>Pro</h3><ul><li>Unlimited custom cards and decks</li><li>Full translation history (browse and search)</li><li>No ads</li><li>Unlimited AI alternatives in the keyboard</li><li>AI summary of each conversation</li></ul><p class="small">Weekly, monthly, or buy once.</p></div>
+<div class="h2-plan"><h3>Free</h3><ul><li>Face-to-face conversation</li><li>Typing and full-screen display</li><li>Photo translation</li><li>Translation keyboard with AI alternatives</li><li>AI alternatives and key phrases: 10 a day (Translate tab and keyboard combined)</li><li>Word lookup in the keyboard</li><li>Offline translation</li><li>Travel cards and 3 cards of your own</li><li>Practise your cards, with a daily goal and reminder</li><li>Small banner ad (watch a short video for 15 ad-free minutes)</li></ul></div>
+<div class="h2-plan pro"><h3>Pro</h3><ul><li>Unlimited custom cards and decks</li><li>Full translation history (browse and search)</li><li>No ads</li><li>Unlimited AI alternatives and key phrases</li><li>AI summary of each conversation</li></ul><p class="small">Weekly, monthly, or buy once.</p></div>
 </div>
 </div></section>
 <section class="h2-cta"><div class="wrap">
@@ -186,7 +208,7 @@
 <a class="store" href="https://apps.apple.com/app/id6827317482"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.77-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.82-.81-3-.79-1.54.02-2.96.9-3.76 2.27-1.6 2.78-.41 6.9 1.15 9.16.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.23-.02 2.01-1.12 2.76-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.42-3.67zM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.02.61-2.67 1.37-.58.67-1.1 1.76-.96 2.8 1.02.08 2.06-.52 2.69-1.28z"/></svg><span>Download on the App Store</span></a>
 <p class="small">iPhone · iOS 18 or later · Free to download · <a href="support/#guide">How each screen works</a></p>
 </div></section>
-<!--home-latest:start--><section class="hl" aria-labelledby="hl-h"><style>.hl{max-width:1080px;margin:56px auto 24px;padding:0 20px;box-sizing:border-box}.hl h2{margin:0 0 18px;font-size:clamp(1.3rem,2.6vw,1.7rem);text-wrap:balance}.hl-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px}.hl-card{display:flex;flex-direction:column;gap:8px;padding:0 0 16px;border-radius:16px;overflow:hidden;background:#f7f4fb;color:inherit;text-decoration:none;transition:transform .15s}.hl-card:hover{transform:translateY(-2px)}.hl-card img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;display:block}.hl-date{padding:4px 16px 0;font-size:.8rem;opacity:.65;font-variant-numeric:tabular-nums}.hl-card strong{padding:0 16px;font-size:1rem;line-height:1.4;font-weight:650;text-wrap:pretty}.hl-more{display:inline-block;margin-top:16px;color:#7a57b8;font-weight:600;text-decoration:none}.hl-more:hover{text-decoration:underline}@media (prefers-color-scheme:dark){.hl-card{background:#221d2a}.hl-more{color:#b9a0e6}}@media (prefers-reduced-motion:reduce){.hl-card{transition:none}}</style><h2 id="hl-h">Latest guides</h2><div class="hl-grid"><a class="hl-card" href="/konjac/blog/delete-iphone-translation-languages/"><img src="/konjac/assets/blog/delete-iphone-translation-languages/hero.webp" alt="A little unicorn sorts a pile of small boxes, setting aside the ones it no longer needs, with a phone nearby" width="600" height="400" loading="lazy" decoding="async"><span class="hl-date">2026-12-03</span><strong>How to Delete iPhone Translation and Speech Language Packs</strong></a><a class="hl-card" href="/konjac/blog/learn-phrases-with-translation-keyboard/"><img src="/konjac/assets/blog/learn-phrases-with-translation-keyboard/hero.webp" alt="A little unicorn sits at a desk, holding a phone in one hand and flipping through colorful cards with the other" width="600" height="400" loading="lazy" decoding="async"><span class="hl-date">2026-12-03</span><strong>Learn Phrases With an iPhone Translation Keyboard</strong></a><a class="hl-card" href="/konjac/blog/zhuyin-english-word-lookup-keyboard/"><img src="/konjac/assets/blog/zhuyin-english-word-lookup-keyboard/hero.webp" alt="A little unicorn looks at a phone keyboard with word suggestions floating above it" width="600" height="400" loading="lazy" decoding="async"><span class="hl-date">2026-12-03</span><strong>Look Up English Words with the Zhuyin iPhone Keyboard</strong></a></div><a class="hl-more" href="/konjac/blog/">All articles →</a></section><!--home-latest:end--></main>
+<!--home-latest:start--><section class="hl" aria-labelledby="hl-h"><style>.hl{max-width:1080px;margin:56px auto 24px;padding:0 20px;box-sizing:border-box}.hl h2{margin:0 0 18px;font-size:clamp(1.3rem,2.6vw,1.7rem);text-wrap:balance}.hl-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px}.hl-card{display:flex;flex-direction:column;gap:8px;padding:0 0 16px;border-radius:16px;overflow:hidden;background:#f7f4fb;color:inherit;text-decoration:none;transition:transform .15s}.hl-card:hover{transform:translateY(-2px)}.hl-card img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;display:block}.hl-date{padding:4px 16px 0;font-size:.8rem;opacity:.65;font-variant-numeric:tabular-nums}.hl-card strong{padding:0 16px;font-size:1rem;line-height:1.4;font-weight:650;text-wrap:pretty}.hl-more{display:inline-block;margin-top:16px;color:#7a57b8;font-weight:600;text-decoration:none}.hl-more:hover{text-decoration:underline}@media (prefers-color-scheme:dark){.hl-card{background:#221d2a}.hl-more{color:#b9a0e6}}@media (prefers-reduced-motion:reduce){.hl-card{transition:none}}</style><h2 id="hl-h">Latest guides</h2><div class="hl-grid"><a class="hl-card" href="/konjac/blog/iphone-photo-translation-offline/"><img src="/konjac/assets/blog/iphone-photo-translation-offline/hero.webp" alt="A little unicorn at a restaurant table holding up a phone to photograph a menu" width="600" height="400" loading="lazy" decoding="async"><span class="hl-date">2026-12-04</span><strong>iPhone Photo Translation: Menus, Signs, Manuals, Offline Too</strong></a><a class="hl-card" href="/konjac/blog/learn-key-phrases-from-translations/"><img src="/konjac/assets/blog/learn-key-phrases-from-translations/hero.webp" alt="A little unicorn holding a yellow highlighter, marking up a big sheet of paper" width="600" height="400" loading="lazy" decoding="async"><span class="hl-date">2026-12-04</span><strong>Konjac Translate: Learn Key Phrases From Every Translation</strong></a><a class="hl-card" href="/konjac/blog/delete-iphone-translation-languages/"><img src="/konjac/assets/blog/delete-iphone-translation-languages/hero.webp" alt="A little unicorn sorts a pile of small boxes, setting aside the ones it no longer needs, with a phone nearby" width="600" height="400" loading="lazy" decoding="async"><span class="hl-date">2026-12-03</span><strong>How to Delete iPhone Translation and Speech Language Packs</strong></a></div><a class="hl-more" href="/konjac/blog/">All articles →</a></section><!--home-latest:end--></main>
 <footer class="site-footer"><div class="wrap">
 <div class="foot-links">
 <a href="support/">Support</a>

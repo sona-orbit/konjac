@@ -42,7 +42,7 @@
 <link rel="alternate" hreflang="x-default" href="https://sonaorbit.app/konjac/">
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/icon-32.png">
 <link rel="apple-touch-icon" href="../assets/icon-180.png">
-<link rel="stylesheet" href="../assets/style.css?v=e5799088">
+<link rel="stylesheet" href="../assets/style.css?v=1939dceb">
 <script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/konjac/*"},{"not":{"selector_matches":"[download],[target=_blank],.no-prerender"}}]},"eagerness":"moderate"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "번역 곤약", "description": "번역 곤약은(는) 여행과 업무에 쓰기 좋은 iPhone 번역 앱이에요. 얼굴을 마주 보고 나누는 대화, 텍스트 번역, 나만의 문구 카드까지 모두 지원해요. 모든 번역은 iPhone에서 처리되어 오프라인에서도 사용할 수 있고, 계정도 필요 없어요.", "operatingSystem": "iOS", "applicationCategory": "TravelApplication", "inLanguage": "ko", "url": "https://sonaorbit.app/konjac/ko/", "image": "https://sonaorbit.app/konjac/assets/icon-512.png", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Sona Orbit"}, "downloadUrl": "https://apps.apple.com/app/id6827317482"}</script>
 </head>
@@ -104,13 +104,35 @@
 </div></section>
 <section class="h2-feat tone-1" id="type"><div class="wrap h2-feat-grid flip">
 <div class="h2-feat-text">
-<p class="h2-kicker">입력</p>
-<h2>소리 내어 말하기 어려울 땐 입력하세요</h2>
-<p class="h2-body">조용한 곳이거나 상대방이 너무 빨리 말할 때는 직접 입력하면 됩니다. 번역 결과를 화면 가득 크게 띄워서 상대방에게 보여 줄 수 있습니다.</p>
-<ul class="h2-points"><li>복사하거나 음성으로 들을 수 있습니다</li><li>두 언어를 한 번에 서로 바꿉니다</li></ul>
+<p class="h2-kicker">번역</p>
+<h2>입력하거나 찍어서 번역하고, 표현 하나 배우기</h2>
+<p class="h2-body">번역 탭에서 문장을 입력하거나, 입력란 모서리의 카메라를 눌러 사진을 찍거나 사진 보관함에서 선택하세요. 사진 속 글자는 iPhone에서 인식되어 입력란에 들어가며, 사진은 저장되지 않습니다. 번역이 끝나면 배울 만한 표현 2~3개가 강조 표시됩니다. 표현을 누르면 의미를 확인하고, 소리를 듣고, 예문을 읽고, 카드로 저장해 연습할 수 있습니다. 편한 표현, 정중한 표현, 짧은 표현은 바로 아래에 있습니다. 핵심 표현과 다른 표현에는 Apple Intelligence 또는 직접 입력한 AI 키가 필요합니다. 무료 버전에서는 버튼을 눌러 표시하며 하루 10회, 키보드와 합산되고 Pro는 제한이 없습니다. AI를 사용할 수 없으면 대신 단어별 풀이가 표시됩니다.</p>
+<ul class="h2-points"><li>언어를 내려받으면 사진 번역도 오프라인에서 사용할 수 있습니다</li><li>의미는 Apple의 기기 내 번역에서 가져오고, 예문은 AI가 작성합니다</li><li>저장한 표현은 “배운 표현” 카드 묶음에 들어가며 무료 카드 3개에 포함되지 않습니다</li><li>번역 결과를 전체 화면으로 보여주거나, 복사하거나, 소리로 들을 수 있습니다</li></ul>
 
 </div>
-<figure class="h2-shot"><div class="h2-stage"><div class="phone solo"><img src="../assets/shots/ko/text.webp" alt="소리 내어 말하기 어려울 땐 입력하세요" width="640" height="1391" loading="lazy" decoding="async"></div></div><figcaption class="h2-cap">▲ 문장을 입력하고 &quot;번역&quot;을 누릅니다.</figcaption></figure>
+<figure class="h2-shot"><div class="h2-stage"><div class="sdemo" role="group" aria-label="번역">
+<input type="checkbox" id="sd-cam" class="kd-in sd-cam-in">
+<input type="radio" name="sp" id="sp0" class="kd-in sp0" checked><input type="radio" name="sp" id="sp1" class="kd-in sp1"><input type="radio" name="sp" id="sp2" class="kd-in sp2">
+<input type="checkbox" id="sd-save1" class="kd-in sv1"><input type="checkbox" id="sd-save2" class="kd-in sv2">
+<div class="sd-in"><p class="sd-src">이 근처에 괜찮은 커피숍을 추천해 주시겠어요?</p><label for="sd-cam" class="sd-cam" title="사진 번역">📷</label>
+<div class="sd-menu"><p>사진 번역</p><span>사진 찍기</span><span>사진 보관함에서 선택</span></div></div>
+<div class="sd-out"><p class="sd-tr"><label for="sp1" class="sd-hl h1">Could you recommend</label> a good coffee shop <label for="sp2" class="sd-hl h2">near here</label>?</p>
+<p class="kd-hint">👆 강조된 표현을 탭하면 의미와 사용법을 볼 수 있어요</p>
+<p class="kd-h">다른 표현</p><div class="kd-row"><span class="kd-tag">일상적인 표현</span><span class="kd-txt">Know any good coffee shops around here?</span><span class="kd-play" aria-hidden="true">🔊</span></div><div class="kd-row"><span class="kd-tag">공손한 표현</span><span class="kd-txt">Would you happen to know a good coffee shop nearby?</span><span class="kd-play" aria-hidden="true">🔊</span></div><div class="kd-row"><span class="kd-tag">짧은 표현</span><span class="kd-txt">Any good coffee shops nearby?</span><span class="kd-play" aria-hidden="true">🔊</span></div></div>
+<div class="sd-sheet s1"><label for="sp0" class="sd-x" aria-label="×">×</label>
+<p class="sd-ph">Could you recommend</p>
+<p class="sd-k">의미</p><p class="sd-v">추천해 주시겠어요?</p>
+<p class="sd-k">예문</p><div class="sd-ex"><span>Could you recommend a good place for dinner?</span><small>저녁 먹기 좋은 곳을 추천해 주시겠어요?</small></div>
+<div class="sd-btns"><label for="sd-save1" class="sd-save">카드로 저장</label><span class="sd-say">🔊 읽어 주기</span></div>
+<p class="sd-toast">✓ 배운 표현에 저장됨</p>
+<p class="sd-note">AI가 작성했으며 오류가 있을 수 있어요.</p></div><div class="sd-sheet s2"><label for="sp0" class="sd-x" aria-label="×">×</label>
+<p class="sd-ph">near here</p>
+<p class="sd-k">의미</p><p class="sd-v">이 근처</p>
+<p class="sd-k">예문</p><div class="sd-ex"><span>Is there a pharmacy near here?</span><small>이 근처에 약국이 있나요?</small></div>
+<div class="sd-btns"><label for="sd-save2" class="sd-save">카드로 저장</label><span class="sd-say">🔊 읽어 주기</span></div>
+<p class="sd-toast">✓ 배운 표현에 저장됨</p>
+<p class="sd-note">AI가 작성했으며 오류가 있을 수 있어요.</p></div>
+</div></div><figcaption class="h2-cap">▲ 직접 해 보세요: 카메라를 누른 뒤 강조된 표현을 눌러 보세요.</figcaption></figure>
 </div></section>
 <section class="h2-feat tone-2" id="offline"><div class="wrap h2-feat-grid">
 <div class="h2-feat-text">
@@ -176,8 +198,8 @@
 <section class="h2-plans"><div class="wrap">
 <h2>무료와 Pro</h2>
 <div class="h2-plan-grid">
-<div class="h2-plan"><h3>무료</h3><ul><li>마주 보고 대화하기</li><li>입력 번역과 전체 화면 표시</li><li>AI 대체 표현이 있는 번역 키보드</li><li>키보드 AI 대체 표현 하루 10회</li><li>키보드에서 단어 검색</li><li>오프라인 번역</li><li>여행 카드와 내 카드 3개</li><li>일일 목표와 알림으로 내 카드 연습하기</li><li>작은 배너 광고(짧은 영상을 보면 15분 동안 광고 없음)</li></ul></div>
-<div class="h2-plan pro"><h3>Pro</h3><ul><li>사용자 지정 카드와 카드 묶음 무제한</li><li>전체 번역 기록</li><li>광고 없음</li><li>키보드 AI 대체 표현 무제한</li><li>대화별 AI 요약</li></ul><p class="small">주간, 월간 또는 한 번만 결제할 수 있습니다.</p></div>
+<div class="h2-plan"><h3>무료</h3><ul><li>마주 보고 대화하기</li><li>입력 번역과 전체 화면 표시</li><li>사진 번역</li><li>AI 대체 표현이 있는 번역 키보드</li><li>AI 대체 표현과 핵심 표현 하루 10회(번역 탭과 키보드 합산)</li><li>키보드에서 단어 검색</li><li>오프라인 번역</li><li>여행 카드와 내 카드 3개</li><li>일일 목표와 알림으로 내 카드 연습하기</li><li>작은 배너 광고(짧은 영상을 보면 15분 동안 광고 없음)</li></ul></div>
+<div class="h2-plan pro"><h3>Pro</h3><ul><li>사용자 지정 카드와 카드 묶음 무제한</li><li>전체 번역 기록</li><li>광고 없음</li><li>AI 대체 표현과 핵심 표현 무제한</li><li>대화별 AI 요약</li></ul><p class="small">주간, 월간 또는 한 번만 결제할 수 있습니다.</p></div>
 </div>
 </div></section>
 <section class="h2-cta"><div class="wrap">
