@@ -1,89 +1,5 @@
 [
  {
-  "slug": "translation-keyboard-privacy",
-  "date": "2026-12-03",
-  "run": "/Users/johnkeng/Works/自製 Apple APP/官網SEO/部落格/konjac/runs/2026-12-03-translation-keyboard-privacy",
-  "langs": {
-   "zh-Hant": {
-    "title": "翻譯鍵盤會偷看我打的字嗎？翻譯蒟蒻鍵盤讀什麼、送到哪裡",
-    "desc": "裝第三方翻譯鍵盤前，最常被問的是「它會不會把我打的字傳出去」。翻譯蒟蒻鍵盤的翻譯在 iPhone 上用 Apple 的翻譯完成，不上傳；AI 說法用 Apple 的裝置端模型，只有你自己填了 AI 金鑰時，才會送到你指定的服務。",
-    "hero_alt": "小獨角獸抱著一支手機，手機外面罩著一個透明的泡泡，泡泡裡的字留在手機上"
-   },
-   "zh-Hans": {
-    "title": "翻译键盘会偷看我打的字吗？翻译蒟蒻键盘读什么、送到哪里",
-    "desc": "装第三方翻译键盘前，最常被问的是“它会不会把我打的字传出去”。翻译蒟蒻键盘的翻译在 iPhone 上用 Apple 的翻译完成，不上传；AI 说法用 Apple 的装置端模型，只有你自己填了 AI 密钥时，才会送到你指定的服务。",
-    "hero_alt": "小独角兽抱着一支手机，手机外面罩着一个透明的泡泡，泡泡里的字留在手机上"
-   },
-   "en": {
-    "title": "Can a Translation Keyboard Read What I Type? Konjac Privacy",
-    "desc": "What does the Konjac Translate keyboard read? Translation stays on your iPhone. Text goes to an AI service only if you add your own AI key.",
-    "hero_alt": "A little unicorn holds a phone inside a clear bubble, with the text staying on the phone"
-   },
-   "es": {
-    "title": "¿Lee lo que escribo el teclado de Gelatina Traductora?",
-    "desc": "¿Qué lee el teclado de Gelatina Traductora? La traducción se hace en tu iPhone. El texto solo llega a un servicio de IA si añades tu propia clave.",
-    "hero_alt": "Un pequeño unicornio sostiene un teléfono dentro de una burbuja transparente; el texto permanece en el teléfono"
-   },
-   "de": {
-    "title": "Kann die Übersetzungsgelee-Tastatur meine Eingaben lesen?",
-    "desc": "Was liest die Übersetzungsgelee-Tastatur? Übersetzungen bleiben auf deinem iPhone. Nur mit deinem eigenen KI-Schlüssel geht Text an einen KI-Dienst.",
-    "hero_alt": "Ein kleines Einhorn hält ein iPhone in einer durchsichtigen Blase. Der Text bleibt auf dem iPhone."
-   },
-   "fr": {
-    "title": "Un clavier de traduction peut-il lire ce que je tape sur iPhone ?",
-    "desc": "Que lit le clavier Gelée Traductrice ? La traduction reste sur votre iPhone. Le texte ne part vers un service d’IA que si vous ajoutez votre propre clé.",
-    "hero_alt": "Une petite licorne tient un téléphone dans une bulle transparente ; le texte reste sur le téléphone"
-   },
-   "pt-BR": {
-    "title": "O teclado da Gelatina Tradutora lê o que eu digito?",
-    "desc": "Saiba o que o teclado da Gelatina Tradutora lê. A tradução fica no iPhone. O texto só vai a um serviço de IA se você adicionar sua própria chave.",
-    "hero_alt": "Um pequeno unicórnio segura um celular dentro de uma bolha transparente, e o texto permanece no aparelho"
-   }
-  }
- },
- {
-  "slug": "keyboard-full-access",
-  "date": "2026-12-03",
-  "run": "/Users/johnkeng/Works/自製 Apple APP/官網SEO/部落格/konjac/runs/2026-12-03-keyboard-full-access",
-  "langs": {
-   "zh-Hant": {
-    "title": "翻譯鍵盤要不要開「允許完整取用」？開與不開差在哪",
-    "desc": "iPhone 加第三方鍵盤時會看到「允許完整取用」，開了會跳警告。翻譯蒟蒻鍵盤開了才能讀剪貼簿、用你自己的 AI 金鑰；不開也能翻選取的字和游標前的那段。這篇列出開與不開的差別與怎麼設定。",
-    "hero_alt": "小獨角獸站在一個大開關旁邊，一邊是關著的小門，一邊是打開的小門，正在想要選哪一邊"
-   },
-   "zh-Hans": {
-    "title": "翻译键盘要不要开“允许完全访问”？开与不开差在哪",
-    "desc": "iPhone 加第三方键盘时会看到“允许完全访问”，开了会跳警告。翻译蒟蒻键盘开了才能读剪贴板、用你自己的 AI 密钥；不开也能翻选取的字和光标前的那段。这篇列出开与不开的差别与怎么设置。",
-    "hero_alt": "小独角兽站在一个大开关旁边，一边是关着的小门，一边是打开的小门，正在想要选哪一边"
-   },
-   "en": {
-    "title": "Should You Allow Full Access for a Translation Keyboard?",
-    "desc": "Konjac Translate works without Full Access, but needs it to read copied text or use your AI key. See what changes and how to adjust the setting.",
-    "hero_alt": "A little unicorn stands beside a large switch, deciding between a closed door and an open door"
-   },
-   "es": {
-    "title": "¿Debes permitir el acceso total a un teclado de traducción?",
-    "desc": "Gelatina Traductora funciona sin acceso total, pero lo necesita para leer texto copiado o usar tu clave de IA. Descubre qué cambia y cómo configurarlo.",
-    "hero_alt": "Un pequeño unicornio está junto a un gran interruptor y duda entre una puerta cerrada y otra abierta"
-   },
-   "de": {
-    "title": "Übersetzungstastatur: Vollen Zugriff erlauben oder nicht?",
-    "desc": "Übersetzungsgelee funktioniert ohne vollen Zugriff. Für kopierten Text oder deinen KI-Schlüssel ist er nötig. Was sich ändert und wo du ihn einstellst.",
-    "hero_alt": "Ein kleines Einhorn steht neben einem großen Schalter und überlegt, ob es die geschlossene oder die offene Tür nehmen soll"
-   },
-   "fr": {
-    "title": "Faut-il autoriser l’accès complet au clavier de traduction ?",
-    "desc": "Gelée Traductrice fonctionne sans accès complet. Découvrez ce que cette option change pour le presse-papiers et votre clé d’IA, et comment la régler.",
-    "hero_alt": "Une petite licorne se tient près d’un grand interrupteur, entre une porte fermée et une porte ouverte"
-   },
-   "pt-BR": {
-    "title": "Devo permitir Acesso Total ao teclado de tradução no iPhone?",
-    "desc": "A Gelatina Tradutora funciona sem Acesso Total, mas precisa dele para ler textos copiados ou usar sua chave de IA. Veja o que muda e como ajustar.",
-    "hero_alt": "Um pequeno unicórnio está ao lado de um interruptor grande, diante de uma porta fechada e outra aberta"
-   }
-  }
- },
- {
   "slug": "delete-iphone-translation-languages",
   "date": "2026-12-03",
   "run": "/Users/johnkeng/Works/自製 Apple APP/官網SEO/部落格/konjac/runs/2026-12-03-delete-iphone-translation-languages",
@@ -126,44 +42,86 @@
   }
  },
  {
-  "slug": "iphone-translation-keyboard",
-  "date": "2026-11-20",
-  "run": "/Users/johnkeng/Works/自製 Apple APP/官網SEO/部落格/konjac/runs/2026-11-20-iphone-translation-keyboard",
+  "slug": "keyboard-full-access",
+  "date": "2026-12-03",
+  "run": "/Users/johnkeng/Works/自製 Apple APP/官網SEO/部落格/konjac/runs/2026-12-03-keyboard-full-access",
   "langs": {
    "zh-Hant": {
-    "title": "用母語寫一段，直接用對方的語言回覆：iPhone 翻譯鍵盤怎麼用",
-    "desc": "回外國朋友或客戶的訊息時，先用自己的語言把想說的話打出來，切到翻譯鍵盤就翻好，按「取代」就換成對方的語言送出；想換語氣還有 AI 的口語、禮貌、簡短說法。大多數 App 的輸入框都能用，附設定步驟與隱私說明。",
-    "hero_alt": "小獨角獸拿著手機坐在咖啡廳，手機下半部是鍵盤，上方的聊天泡泡正在換成另一種語言"
+    "title": "翻譯鍵盤要不要開「允許完整取用」？建議打開，開了會做什麼",
+    "desc": "iPhone 加第三方鍵盤時會看到「允許完整取用」，開了會跳警告。在 iOS 26 等版本，翻譯蒟蒻鍵盤要開了它才能使用 Apple 的翻譯；開了之後也能讀剪貼簿、用你自己的 AI 金鑰。這篇說明開了會做什麼、不會做什麼，以及怎麼設定。",
+    "hero_alt": "小獨角獸站在一個大開關旁邊，一邊是關著的小門，一邊是打開的小門，正在想要選哪一邊"
    },
    "zh-Hans": {
-    "title": "用母语写一段，直接用对方的语言回复：iPhone 翻译键盘怎么用",
-    "desc": "回外国朋友或客户的消息时，先用自己的语言把想说的话打出来，切到翻译键盘就翻好，按“取代”就换成对方的语言送出；想换语气还有 AI 的口语、礼貌、简短说法。大多数 App 的输入框都能用，附设置步骤与隐私说明。",
-    "hero_alt": "小独角兽拿著手机坐在咖啡厅，手机下半部是键盘，上方的聊天泡泡正在换成另一种语言"
+    "title": "翻译键盘要不要开“允许完整取用”？建议打开，开了会做什么",
+    "desc": "iPhone 加第三方键盘时会看到“允许完整取用”，开了会跳警告。在 iOS 26 等版本，翻译蒟蒻键盘要开了它才能使用 Apple 的翻译；开了之后也能读剪贴簿、用你自己的 AI 金钥。这篇说明开了会做什么、不会做什么，以及怎么设置。",
+    "hero_alt": "小独角兽站在一个大开关旁边，一边是关著的小门，一边是打开的小门，正在想要选哪一边"
    },
    "en": {
-    "title": "Write in Your Language, Reply in Theirs: How to Use an iPhone Translation Keyboard",
-    "desc": "Write a reply in your language, switch to the Konjac Translate keyboard, and replace it with a translation. Learn how to set it up and use it privately.",
-    "hero_alt": "A little unicorn sits in a café holding a phone, with a keyboard below chat bubbles changing into another language"
+    "title": "Does the Konjac Translate Keyboard Need Full Access on iPhone?",
+    "desc": "Learn why the Konjac Translate keyboard needs Full Access on some iPhones, what it can do with it, and how to turn it on or off.",
+    "hero_alt": "A little unicorn stands beside a large switch, deciding between a closed door and an open door"
    },
    "es": {
-    "title": "Escribe en tu idioma y responde en el suyo: cómo usar un teclado traductor en iPhone",
-    "desc": "Escribe en tu idioma, cambia al teclado de Gelatina Traductora y sustituye tu texto por la traducción. Aprende a configurarlo y usarlo de forma privada.",
-    "hero_alt": "Un pequeño unicornio está sentado en una cafetería con un teléfono; debajo, un teclado muestra bocadillos de chat que cambian a otro idioma"
+    "title": "¿Necesita acceso total el teclado de Gelatina Traductora?",
+    "desc": "Descubre por qué el teclado de Gelatina Traductora necesita acceso total en algunos iPhone, qué puede hacer con él y cómo activarlo o desactivarlo.",
+    "hero_alt": "Un pequeño unicornio está junto a un interruptor grande y decide entre una puerta cerrada y otra abierta"
    },
    "de": {
-    "title": "In deiner Sprache schreiben, in seiner antworten: So nutzt du eine Übersetzungstastatur auf dem iPhone",
-    "desc": "Schreib deine Antwort auf Deutsch und übersetze sie direkt im Textfeld. So richtest du die Tastatur von Übersetzungsgelee ein und nutzt sie privat.",
-    "hero_alt": "Ein kleines Einhorn sitzt mit einem Smartphone in einem Café; unter Sprechblasen, deren Sprache sich ändert, ist eine Tastatur zu sehen"
+    "title": "Braucht die Tastatur von Übersetzungsgelee vollen Zugriff?",
+    "desc": "Warum die Tastatur von Übersetzungsgelee auf manchen iPhones vollen Zugriff braucht, was sich dadurch ändert und wie du ihn ein- oder ausschaltest.",
+    "hero_alt": "Ein kleines Einhorn steht neben einem großen Schalter und überlegt, ob es die geschlossene oder die offene Tür nehmen soll"
    },
    "fr": {
-    "title": "Écrivez dans votre langue, répondez dans la sienne : utiliser un clavier de traduction sur iPhone",
-    "desc": "Rédigez dans votre langue, puis utilisez le clavier de Gelée Traductrice pour traduire votre réponse dans l’app où vous écrivez.",
-    "hero_alt": "Une petite licorne est assise dans un café, un téléphone à la main, avec un clavier sous des bulles de discussion qui changent de langue"
+    "title": "Clavier Gelée Traductrice : faut-il autoriser l’accès complet ?",
+    "desc": "Pourquoi le clavier Gelée Traductrice demande l’accès complet sur certains iPhone, ce que cela change et comment l’activer ou le désactiver.",
+    "hero_alt": "Une petite licorne se tient près d’un grand interrupteur, face à une porte fermée et une porte ouverte"
    },
    "pt-BR": {
-    "title": "Escreva no seu idioma e responda no da outra pessoa: como usar um teclado tradutor no iPhone",
-    "desc": "Escreva no seu idioma, mude para o teclado da Gelatina Tradutora e substitua o texto pela tradução. Veja como configurar e usar com privacidade.",
-    "hero_alt": "Um pequeno unicórnio está sentado em um café com um celular nas mãos; abaixo, um teclado aparece sob balões de conversa que mudam de idioma"
+    "title": "Teclado da Gelatina Tradutora precisa de acesso total?",
+    "desc": "Saiba por que o teclado da Gelatina Tradutora precisa de acesso total em alguns iPhones, o que muda ao ativá-lo e como desativá-lo.",
+    "hero_alt": "Um pequeno unicórnio está ao lado de um grande interruptor, diante de uma porta fechada e outra aberta"
+   }
+  }
+ },
+ {
+  "slug": "translation-keyboard-privacy",
+  "date": "2026-12-03",
+  "run": "/Users/johnkeng/Works/自製 Apple APP/官網SEO/部落格/konjac/runs/2026-12-03-translation-keyboard-privacy",
+  "langs": {
+   "zh-Hant": {
+    "title": "翻譯鍵盤會偷看我打的字嗎？翻譯蒟蒻鍵盤讀什麼、送到哪裡",
+    "desc": "裝第三方翻譯鍵盤前，最常被問的是「它會不會把我打的字傳出去」。翻譯蒟蒻鍵盤的翻譯在 iPhone 上用 Apple 的翻譯完成，不上傳；AI 說法用 Apple 的裝置端模型，只有你自己填了 AI 金鑰時，才會送到你指定的服務。",
+    "hero_alt": "小獨角獸抱著一支手機，手機外面罩著一個透明的泡泡，泡泡裡的字留在手機上"
+   },
+   "zh-Hans": {
+    "title": "翻译键盘会偷看我打的字吗？翻译蒟蒻键盘读什么、送到哪里",
+    "desc": "装第三方翻译键盘前，最常被问的是“它会不会把我打的字传出去”。翻译蒟蒻键盘的翻译在 iPhone 上用 Apple 的翻译完成，不上传；AI 说法用 Apple 的装置端模型，只有你自己填了 AI 金钥时，才会送到你指定的服务。",
+    "hero_alt": "小独角兽抱著一支手机，手机外面罩著一个透明的泡泡，泡泡里的字留在手机上"
+   },
+   "en": {
+    "title": "Does a Translation Keyboard Send My Text? Konjac Translate",
+    "desc": "Does the Konjac Translate keyboard send your text anywhere? Translation stays on your iPhone. Text goes to an AI service only if you add your own AI key.",
+    "hero_alt": "A little unicorn holds a phone inside a clear bubble, with the text staying on the phone"
+   },
+   "es": {
+    "title": "¿El teclado de Gelatina Traductora envía lo que escribes?",
+    "desc": "¿El teclado de Gelatina Traductora envía tus textos? Traduce en tu iPhone. Solo envía texto a un servicio de IA si añades tu propia clave.",
+    "hero_alt": "Un pequeño unicornio sostiene un teléfono dentro de una burbuja transparente, y el texto permanece en el teléfono"
+   },
+   "de": {
+    "title": "Sendet eine Übersetzungstastatur meinen Text?",
+    "desc": "Sendet die Tastatur von Übersetzungsgelee deinen Text weiter? Die Übersetzung bleibt auf dem iPhone. Nur mit deinem eigenen KI-Schlüssel gehen Texte an einen KI-Dienst.",
+    "hero_alt": "Ein kleines Einhorn hält ein iPhone in einer durchsichtigen Blase; der Text bleibt auf dem iPhone"
+   },
+   "fr": {
+    "title": "Un clavier de traduction envoie-t-il vos textes ailleurs ?",
+    "desc": "Le clavier de Gelée Traductrice traduit sur votre iPhone. Vos textes ne sont envoyés à un service d’IA que si vous ajoutez votre propre clé.",
+    "hero_alt": "Une petite licorne tient un téléphone dans une bulle transparente, et le texte reste sur le téléphone"
+   },
+   "pt-BR": {
+    "title": "Teclado de tradução envia meus textos? Gelatina Tradutora",
+    "desc": "O teclado da Gelatina Tradutora envia seus textos? A tradução fica no iPhone. O texto só vai para um serviço de IA se você adicionar sua própria chave.",
+    "hero_alt": "Um pequeno unicórnio segura um celular dentro de uma bolha transparente, enquanto o texto permanece no celular"
    }
   }
  },
@@ -206,6 +164,48 @@
     "title": "Como traduzir conversas cara a cara no iPhone",
     "desc": "Saiba onde colocar o iPhone, como alternar as falas e o que fazer em lugares barulhentos. Veja os passos no Traduzir, Google Tradutor e Gelatina Tradutora.",
     "hero_alt": "Um pequeno unicórnio e uma recepcionista de hotel olham para seus lados de um celular deitado no balcão entre eles"
+   }
+  }
+ },
+ {
+  "slug": "iphone-translation-keyboard",
+  "date": "2026-11-20",
+  "run": "/Users/johnkeng/Works/自製 Apple APP/官網SEO/部落格/konjac/runs/2026-11-20-iphone-translation-keyboard",
+  "langs": {
+   "zh-Hant": {
+    "title": "用母語寫一段，直接用對方的語言回覆：iPhone 翻譯鍵盤怎麼用",
+    "desc": "回外國朋友或客戶的訊息時，先用自己的語言把想說的話打出來，切到翻譯鍵盤就翻好，按「取代」就換成對方的語言送出；想換語氣還有 AI 的口語、禮貌、簡短說法。大多數 App 的輸入框都能用，附設定步驟與隱私說明。",
+    "hero_alt": "小獨角獸拿著手機坐在咖啡廳，手機下半部是鍵盤，上方的聊天泡泡正在換成另一種語言"
+   },
+   "zh-Hans": {
+    "title": "用母语写一段，直接用对方的语言回复：iPhone 翻译键盘怎么用",
+    "desc": "回外国朋友或客户的消息时，先用自己的语言把想说的话打出来，切到翻译键盘就翻好，按“取代”就换成对方的语言送出；想换语气还有 AI 的口语、礼貌、简短说法。大多数 App 的输入框都能用，附设置步骤与隐私说明。",
+    "hero_alt": "小独角兽拿著手机坐在咖啡厅，手机下半部是键盘，上方的聊天泡泡正在换成另一种语言"
+   },
+   "en": {
+    "title": "iPhone Translation Keyboard: Reply in Another Language",
+    "desc": "Write a reply in your language, switch to the translation keyboard, and replace it with a translation. Learn how to set it up and what it can read.",
+    "hero_alt": "A little unicorn sits in a café holding a phone. A keyboard fills the lower half of the screen while a chat bubble above changes languages."
+   },
+   "es": {
+    "title": "Teclado traductor para iPhone: responde en otro idioma",
+    "desc": "Escribe una respuesta en tu idioma y sustitúyela por una traducción desde el teclado. Aprende a configurarlo y qué texto puede leer.",
+    "hero_alt": "Un pequeño unicornio está sentado en una cafetería con un teléfono. Un teclado ocupa la mitad inferior de la pantalla y un bocadillo de chat cambia de idioma encima."
+   },
+   "de": {
+    "title": "iPhone-Übersetzungstastatur: In anderen Sprachen antworten",
+    "desc": "Schreibe eine Antwort auf Deutsch und ersetze sie direkt im Nachrichtenfeld durch die Übersetzung. So richtest du die Tastatur ein und nutzt sie.",
+    "hero_alt": "Ein kleines Einhorn sitzt mit einem Smartphone in einem Café. Eine Tastatur füllt die untere Hälfte des Bildschirms, während eine Chatblase darüber die Sprache wechselt."
+   },
+   "fr": {
+    "title": "Clavier de traduction iPhone : répondre dans une autre langue",
+    "desc": "Écrivez une réponse dans votre langue, passez au clavier de traduction et remplacez votre texte. Voici comment le configurer et ce qu’il peut lire.",
+    "hero_alt": "Une petite licorne est assise dans un café, un téléphone à la main. Un clavier occupe la moitié inférieure de l’écran, tandis qu’une bulle de discussion au-dessus change de langue."
+   },
+   "pt-BR": {
+    "title": "Como traduzir mensagens com um teclado no iPhone",
+    "desc": "Escreva uma resposta no seu idioma e use o teclado de tradução para substituí-la pela versão traduzida. Veja como configurar e usar.",
+    "hero_alt": "Um pequeno unicórnio está sentado em um café com um celular na mão. Um teclado ocupa a metade inferior da tela, enquanto um balão de conversa acima muda de idioma."
    }
   }
  },
