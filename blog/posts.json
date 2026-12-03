@@ -42,44 +42,86 @@
   }
  },
  {
-  "slug": "keyboard-full-access",
+  "slug": "learn-phrases-with-translation-keyboard",
   "date": "2026-12-03",
-  "run": "/Users/johnkeng/Works/自製 Apple APP/官網SEO/部落格/konjac/runs/2026-12-03-keyboard-full-access",
+  "run": "/Users/johnkeng/Works/自製 Apple APP/官網SEO/部落格/konjac/runs/2026-12-03-learn-phrases-with-translation-keyboard",
   "langs": {
    "zh-Hant": {
-    "title": "翻譯鍵盤要不要開「允許完整取用」？建議打開，開了會做什麼",
-    "desc": "iPhone 加第三方鍵盤時會看到「允許完整取用」，開了會跳警告。在 iOS 26 等版本，翻譯蒟蒻鍵盤要開了它才能使用 Apple 的翻譯；開了之後也能讀剪貼簿、用你自己的 AI 金鑰。這篇說明開了會做什麼、不會做什麼，以及怎麼設定。",
-    "hero_alt": "小獨角獸站在一個大開關旁邊，一邊是關著的小門，一邊是打開的小門，正在想要選哪一邊"
+    "title": "用翻譯鍵盤背句子：送出的譯文自動存成卡片，每天練一點",
+    "desc": "打開翻譯蒟蒻的「鍵盤句子本」，用翻譯鍵盤送出的譯文會自動存進「我的卡片」的句子本，只存在手機、不算免費卡片張數。再用「練習這組卡片」複習，有熟悉度、每日目標、連續天數和每日提醒。",
+    "hero_alt": "小獨角獸坐在書桌前，一手拿著手機，一手翻著一疊彩色小卡片"
    },
    "zh-Hans": {
-    "title": "翻译键盘要不要开“允许完整取用”？建议打开，开了会做什么",
-    "desc": "iPhone 加第三方键盘时会看到“允许完整取用”，开了会跳警告。在 iOS 26 等版本，翻译蒟蒻键盘要开了它才能使用 Apple 的翻译；开了之后也能读剪贴簿、用你自己的 AI 金钥。这篇说明开了会做什么、不会做什么，以及怎么设置。",
-    "hero_alt": "小独角兽站在一个大开关旁边，一边是关著的小门，一边是打开的小门，正在想要选哪一边"
+    "title": "用翻译键盘背句子：送出的译文自动存成卡片，每天练一点",
+    "desc": "打开翻译蒟蒻的“键盘短语本”，用翻译键盘送出的译文会自动存进“我的卡片”的短语本，只存在手机、不算免费卡片张数。再用“练习这组卡片”复习，有熟悉度、每日目标、连续天数和每日提醒。",
+    "hero_alt": "小独角兽坐在书桌前，一手拿著手机，一手翻著一叠彩色小卡片"
    },
    "en": {
-    "title": "Does the Konjac Translate Keyboard Need Full Access on iPhone?",
-    "desc": "Learn why the Konjac Translate keyboard needs Full Access on some iPhones, what it can do with it, and how to turn it on or off.",
-    "hero_alt": "A little unicorn stands beside a large switch, deciding between a closed door and an open door"
+    "title": "Learn Phrases With an iPhone Translation Keyboard",
+    "desc": "Save phrases you use with the Konjac Translate keyboard, then practice them as cards. They stay on your iPhone and don't count toward your free card limit.",
+    "hero_alt": "A little unicorn sits at a desk, holding a phone in one hand and flipping through colorful cards with the other"
    },
    "es": {
-    "title": "¿Necesita acceso total el teclado de Gelatina Traductora?",
-    "desc": "Descubre por qué el teclado de Gelatina Traductora necesita acceso total en algunos iPhone, qué puede hacer con él y cómo activarlo o desactivarlo.",
-    "hero_alt": "Un pequeño unicornio está junto a un interruptor grande y decide entre una puerta cerrada y otra abierta"
+    "title": "Aprende frases con el teclado traductor del iPhone",
+    "desc": "Guarda las frases que uses con el teclado de Gelatina Traductora y repásalas como tarjetas. Se quedan en tu iPhone y no cuentan para el límite gratuito.",
+    "hero_alt": "Un pequeño unicornio está sentado ante un escritorio, con un teléfono en una mano y tarjetas de colores en la otra"
    },
    "de": {
-    "title": "Braucht die Tastatur von Übersetzungsgelee vollen Zugriff?",
-    "desc": "Warum die Tastatur von Übersetzungsgelee auf manchen iPhones vollen Zugriff braucht, was sich dadurch ändert und wie du ihn ein- oder ausschaltest.",
-    "hero_alt": "Ein kleines Einhorn steht neben einem großen Schalter und überlegt, ob es die geschlossene oder die offene Tür nehmen soll"
+    "title": "Mit der iPhone-Übersetzungstastatur Sätze lernen",
+    "desc": "Speichere Sätze, die du mit der Tastatur von Übersetzungsgelee verwendest, und übe sie als Karten. Sie bleiben auf deinem iPhone.",
+    "hero_alt": "Ein kleines Einhorn sitzt am Schreibtisch, hält in einer Hand ein Handy und blättert mit der anderen durch bunte Karten"
    },
    "fr": {
-    "title": "Clavier Gelée Traductrice : faut-il autoriser l’accès complet ?",
-    "desc": "Pourquoi le clavier Gelée Traductrice demande l’accès complet sur certains iPhone, ce que cela change et comment l’activer ou le désactiver.",
-    "hero_alt": "Une petite licorne se tient près d’un grand interrupteur, face à une porte fermée et une porte ouverte"
+    "title": "Apprendre des phrases avec un clavier de traduction iPhone",
+    "desc": "Enregistrez les phrases utilisées avec le clavier de Gelée Traductrice, puis révisez-les sous forme de cartes. Elles restent sur votre iPhone.",
+    "hero_alt": "Une petite licorne est assise à un bureau, un téléphone dans une main et des cartes colorées dans l’autre"
    },
    "pt-BR": {
-    "title": "Teclado da Gelatina Tradutora precisa de acesso total?",
-    "desc": "Saiba por que o teclado da Gelatina Tradutora precisa de acesso total em alguns iPhones, o que muda ao ativá-lo e como desativá-lo.",
-    "hero_alt": "Um pequeno unicórnio está ao lado de um grande interruptor, diante de uma porta fechada e outra aberta"
+    "title": "Aprenda frases com o teclado de tradução do iPhone",
+    "desc": "Salve frases que você usa com o teclado da Gelatina Tradutora e pratique com cartões. Elas ficam no iPhone e não entram no limite de cartões gratuitos.",
+    "hero_alt": "Um pequeno unicórnio sentado à mesa segura um celular com uma mão e folheia cartões coloridos com a outra"
+   }
+  }
+ },
+ {
+  "slug": "zhuyin-english-word-lookup-keyboard",
+  "date": "2026-12-03",
+  "run": "/Users/johnkeng/Works/自製 Apple APP/官網SEO/部落格/konjac/runs/2026-12-03-zhuyin-english-word-lookup-keyboard",
+  "langs": {
+   "zh-Hant": {
+    "title": "iPhone 鍵盤用注音查英文單字：打注音出英文，打英文出中文",
+    "desc": "翻譯蒟蒻的翻譯鍵盤有注音打字盤：打注音，上方直接出英文單字；切到 ABC 打英文，出中文；翻好的句子下方還有逐詞對照。中英詞庫下載一次，之後在 iPhone 上離線查。",
+    "hero_alt": "小獨角獸看著手機鍵盤，鍵盤上方浮出幾個小泡泡，像是一個個候選單字"
+   },
+   "zh-Hans": {
+    "title": "iPhone 键盘用注音查英文单字：打注音出英文，打英文出中文",
+    "desc": "翻译蒟蒻的翻译键盘有注音输入面板：打注音，上方直接出英文单字；切到 ABC 打英文，出中文；翻好的句子下方还有逐词对照。中英词库下载一次，之后在 iPhone 上离线查。",
+    "hero_alt": "小独角兽看著手机键盘，键盘上方浮出几个小泡泡，像是一个个候选单字"
+   },
+   "en": {
+    "title": "Look Up English Words with the Zhuyin iPhone Keyboard",
+    "desc": "Type Zhuyin to find English words, or type English to find Chinese. Download the word list once to look up words offline on your iPhone.",
+    "hero_alt": "A little unicorn looks at a phone keyboard with word suggestions floating above it"
+   },
+   "es": {
+    "title": "Buscar palabras en inglés con el teclado zhuyin del iPhone",
+    "desc": "Escribe en zhuyin para buscar palabras en inglés, o en inglés para buscar palabras en chino. Descarga la lista una vez y úsala sin conexión en tu iPhone.",
+    "hero_alt": "Un pequeño unicornio mira un teclado de teléfono con sugerencias de palabras flotando encima"
+   },
+   "de": {
+    "title": "Mit der Zhuyin-Tastatur englische Wörter nachschlagen",
+    "desc": "Tippe Zhuyin, um englische Wörter zu finden, oder Englisch für chinesische Wörter. Lade die Wortliste einmal herunter und schlage Wörter offline nach.",
+    "hero_alt": "Ein kleines Einhorn schaut auf eine Handytastatur, über der Wortvorschläge schweben"
+   },
+   "fr": {
+    "title": "Rechercher des mots anglais avec le clavier zhuyin sur iPhone",
+    "desc": "Saisissez du zhuyin pour trouver des mots anglais, ou de l’anglais pour trouver des mots chinois. Téléchargez la liste une fois pour chercher hors ligne.",
+    "hero_alt": "Une petite licorne regarde un clavier de téléphone avec des suggestions de mots au-dessus"
+   },
+   "pt-BR": {
+    "title": "Como buscar palavras em inglês com o teclado Zhuyin no iPhone",
+    "desc": "Digite em Zhuyin para encontrar palavras em inglês ou digite em inglês para encontrar palavras em chinês. Baixe a lista uma vez e consulte offline no iPhone.",
+    "hero_alt": "Um pequeno unicórnio olha para o teclado de um celular com sugestões de palavras acima dele"
    }
   }
  },
@@ -90,38 +132,80 @@
   "langs": {
    "zh-Hant": {
     "title": "翻譯鍵盤會偷看我打的字嗎？翻譯蒟蒻鍵盤讀什麼、送到哪裡",
-    "desc": "裝第三方翻譯鍵盤前，最常被問的是「它會不會把我打的字傳出去」。翻譯蒟蒻鍵盤的翻譯在 iPhone 上用 Apple 的翻譯完成，不上傳；AI 說法用 Apple 的裝置端模型，只有你自己填了 AI 金鑰時，才會送到你指定的服務。",
+    "desc": "裝第三方翻譯鍵盤前，最常被問的是「它會不會把我打的字傳出去」。翻譯蒟蒻鍵盤的翻譯在 iPhone 上用 Apple 的翻譯完成，不上傳；AI 說法用 Apple 的裝置端模型，只有你自己填了 AI 金鑰時，才會送到你指定的服務。也說明「鍵盤句子本」存什麼、存在哪裡。",
     "hero_alt": "小獨角獸抱著一支手機，手機外面罩著一個透明的泡泡，泡泡裡的字留在手機上"
    },
    "zh-Hans": {
     "title": "翻译键盘会偷看我打的字吗？翻译蒟蒻键盘读什么、送到哪里",
-    "desc": "装第三方翻译键盘前，最常被问的是“它会不会把我打的字传出去”。翻译蒟蒻键盘的翻译在 iPhone 上用 Apple 的翻译完成，不上传；AI 说法用 Apple 的装置端模型，只有你自己填了 AI 金钥时，才会送到你指定的服务。",
-    "hero_alt": "小独角兽抱著一支手机，手机外面罩著一个透明的泡泡，泡泡里的字留在手机上"
+    "desc": "装第三方翻译键盘前，最常被问的是“它会不会把我打的字传出去”。翻译蒟蒻键盘的翻译在 iPhone 上用 Apple 的翻译完成，不上传；AI 说法用 Apple 的装置端模型，只有你自己填了 AI 密钥时，才会送到你指定的服务。也说明“键盘短语本”存什么、存在哪里。",
+    "hero_alt": "小独角兽抱着一支手机，手机外面罩着一个透明的泡泡，泡泡里的字留在手机上"
    },
    "en": {
-    "title": "Does a Translation Keyboard Send My Text? Konjac Translate",
-    "desc": "Does the Konjac Translate keyboard send your text anywhere? Translation stays on your iPhone. Text goes to an AI service only if you add your own AI key.",
+    "title": "Does a Translation Keyboard Read What I Type? Privacy Guide",
+    "desc": "What does the Konjac Translate keyboard read? Learn what stays on your iPhone, when text goes to an AI service, and how the Keyboard phrasebook works.",
     "hero_alt": "A little unicorn holds a phone inside a clear bubble, with the text staying on the phone"
    },
    "es": {
-    "title": "¿El teclado de Gelatina Traductora envía lo que escribes?",
-    "desc": "¿El teclado de Gelatina Traductora envía tus textos? Traduce en tu iPhone. Solo envía texto a un servicio de IA si añades tu propia clave.",
+    "title": "¿El teclado de traducción lee lo que escribo? Privacidad",
+    "desc": "¿Qué lee el teclado de Gelatina Traductora? Descubre qué se queda en tu iPhone, cuándo se envía texto a una IA y cómo funciona el libro de frases.",
     "hero_alt": "Un pequeño unicornio sostiene un teléfono dentro de una burbuja transparente, y el texto permanece en el teléfono"
    },
    "de": {
-    "title": "Sendet eine Übersetzungstastatur meinen Text?",
-    "desc": "Sendet die Tastatur von Übersetzungsgelee deinen Text weiter? Die Übersetzung bleibt auf dem iPhone. Nur mit deinem eigenen KI-Schlüssel gehen Texte an einen KI-Dienst.",
-    "hero_alt": "Ein kleines Einhorn hält ein iPhone in einer durchsichtigen Blase; der Text bleibt auf dem iPhone"
+    "title": "Liest eine Übersetzungstastatur mit? Datenschutz erklärt",
+    "desc": "Was liest die Tastatur von Übersetzungsgelee? Erfahre, was auf deinem iPhone bleibt, wann Text an einen KI-Dienst geht und wie die Phrasensammlung funktioniert.",
+    "hero_alt": "Ein kleines Einhorn hält ein iPhone in einer durchsichtigen Blase; der Text bleibt auf dem Gerät"
    },
    "fr": {
-    "title": "Un clavier de traduction envoie-t-il vos textes ailleurs ?",
-    "desc": "Le clavier de Gelée Traductrice traduit sur votre iPhone. Vos textes ne sont envoyés à un service d’IA que si vous ajoutez votre propre clé.",
+    "title": "Un clavier de traduction lit-il ce que je tape ? Vie privée",
+    "desc": "Que lit le clavier de Gelée Traductrice ? Découvrez ce qui reste sur votre iPhone, quand le texte part vers un service d’IA et comment fonctionnent les fiches.",
     "hero_alt": "Une petite licorne tient un téléphone dans une bulle transparente, et le texte reste sur le téléphone"
    },
    "pt-BR": {
-    "title": "Teclado de tradução envia meus textos? Gelatina Tradutora",
-    "desc": "O teclado da Gelatina Tradutora envia seus textos? A tradução fica no iPhone. O texto só vai para um serviço de IA se você adicionar sua própria chave.",
-    "hero_alt": "Um pequeno unicórnio segura um celular dentro de uma bolha transparente, enquanto o texto permanece no celular"
+    "title": "Teclado de tradução lê o que eu digito? Guia de privacidade",
+    "desc": "O que o teclado da Gelatina Tradutora lê? Saiba o que fica no iPhone, quando um serviço de IA recebe texto e como funcionam as frases salvas.",
+    "hero_alt": "Um pequeno unicórnio segura um celular dentro de uma bolha transparente, e o texto permanece no aparelho"
+   }
+  }
+ },
+ {
+  "slug": "keyboard-full-access",
+  "date": "2026-12-03",
+  "run": "/Users/johnkeng/Works/自製 Apple APP/官網SEO/部落格/konjac/runs/2026-12-03-keyboard-full-access",
+  "langs": {
+   "zh-Hant": {
+    "title": "翻譯鍵盤要不要開「允許完整取用」？建議打開，開了會做什麼",
+    "desc": "iPhone 加第三方鍵盤時會看到「允許完整取用」，開了會跳警告。在 iOS 26 等版本，翻譯蒟蒻鍵盤要開了它才能使用 Apple 的翻譯；開了之後也能讀剪貼簿、用你自己的 AI 金鑰。這篇說明開了會做什麼、不會做什麼，以及怎麼設定。",
+    "hero_alt": "小獨角獸站在一個大開關旁邊，一邊是關著的小門，一邊是打開的小門，正在想要選哪一邊"
+   },
+   "zh-Hans": {
+    "title": "翻译键盘要不要开“允许完全访问”？建议打开，开了会做什么",
+    "desc": "iPhone 加第三方键盘时会看到“允许完全访问”，开了会跳警告。在 iOS 26 等版本，翻译蒟蒻键盘要开了它才能使用 Apple 的翻译；开了之后也能读剪贴板、用你自己的 AI 密钥。这篇说明开了会做什么、不会做什么，以及怎么设置。",
+    "hero_alt": "小独角兽站在一个大开关旁边，一边是关着的小门，一边是打开的小门，正在想要选哪一边"
+   },
+   "en": {
+    "title": "Does the Konjac Translate Keyboard Need Full Access on iPhone?",
+    "desc": "Learn why the Konjac Translate keyboard needs Allow Full Access on some iPhones, what it lets the keyboard do, and how to turn it on or off.",
+    "hero_alt": "A little unicorn stands by a large switch, deciding between a closed door and an open door"
+   },
+   "es": {
+    "title": "¿Necesita acceso total el teclado de Gelatina Traductora?",
+    "desc": "Descubre por qué el teclado de Gelatina Traductora necesita acceso total en algunos iPhone, qué permite hacer y cómo activarlo o desactivarlo.",
+    "hero_alt": "Un pequeño unicornio está junto a un gran interruptor y decide entre una puerta cerrada y otra abierta"
+   },
+   "de": {
+    "title": "Braucht die Tastatur von Übersetzungsgelee vollen Zugriff?",
+    "desc": "Warum die Tastatur von Übersetzungsgelee auf manchen iPhones vollen Zugriff braucht, was das erlaubt und wie du ihn ein- oder ausschaltest.",
+    "hero_alt": "Ein kleines Einhorn steht vor einem großen Schalter und überlegt, ob es zur geschlossenen oder zur offenen Tür gehen soll"
+   },
+   "fr": {
+    "title": "Clavier Gelée Traductrice : faut-il autoriser l’accès complet ?",
+    "desc": "Pourquoi le clavier Gelée Traductrice demande l’accès complet sur certains iPhone, ce que cela permet et comment l’activer ou le désactiver.",
+    "hero_alt": "Une petite licorne se tient près d’un grand interrupteur, entre une porte fermée et une porte ouverte"
+   },
+   "pt-BR": {
+    "title": "O teclado da Gelatina Tradutora precisa de Acesso Total?",
+    "desc": "Saiba por que o teclado da Gelatina Tradutora pode precisar de Acesso Total no iPhone, o que essa permissão faz e como ativá-la ou desativá-la.",
+    "hero_alt": "Um pequeno unicórnio está ao lado de um grande interruptor, decidindo entre uma porta fechada e uma aberta"
    }
   }
  },
