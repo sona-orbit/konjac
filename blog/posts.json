@@ -1,5 +1,47 @@
 [
  {
+  "slug": "what-language-is-that",
+  "date": "2026-12-15",
+  "run": "官網SEO/部落格/konjac/runs/2026-12-15-what-language-is-that",
+  "langs": {
+   "zh-Hant": {
+    "title": "聽不出對方說什麼語言？讓他說一句，iPhone 幫你聽出來",
+    "desc": "翻譯蒟蒻 1.6.0 的「這是什麼語言？」：在對話頁按對方語言旁的耳朵，讓對方說一句話，App 在 iPhone 上聽出是哪種語言，自動設成對方的語言，剛才那句也直接翻出來。聲音不上傳、不保存。",
+    "hero_alt": "小獨角獸在車站長椅上把手機遞向正在說話的旅人，豎起耳朵仔細聽"
+   },
+   "zh-Hans": {
+    "title": "听不出对方说什么语言？让他说一句，iPhone 帮你听出来",
+    "desc": "翻译蒟蒻 1.6.0 的“这是什么语言？”：在对话页按对方语言旁的耳朵，让对方说一句话，App 在 iPhone 上听出是哪种语言，自动设成对方的语言，刚才那句也直接翻出来。声音不上传、不保存。",
+    "hero_alt": "小独角兽在车站长椅上把手机递向正在说话的旅人，竖起耳朵仔细听"
+   },
+   "en": {
+    "title": "Can't Tell What Language Someone Speaks? Let iPhone Listen",
+    "desc": "Tap the ear icon in Konjac Translate, have someone speak, and your iPhone identifies the language and translates that line. Nothing is uploaded or saved.",
+    "hero_alt": "A little unicorn on a train station bench holds out a phone toward a talking traveler, ears perked up to listen closely"
+   },
+   "es": {
+    "title": "¿No sabes qué idioma habla alguien? Deja que tu iPhone escuche",
+    "desc": "Toca el icono de la oreja en Gelatina Traductora, deja que alguien hable y tu iPhone identifica el idioma y traduce la frase. No se sube ni se guarda nada.",
+    "hero_alt": "Un pequeño unicornio sentado en un banco de la estación de tren le acerca el teléfono a un viajero que habla, con las orejas atentas para escuchar bien"
+   },
+   "de": {
+    "title": "Welche Sprache spricht mein Gegenüber? iPhone hört zu",
+    "desc": "Ohr-Symbol antippen, der andere spricht – Übersetzungsgelee erkennt die Sprache und übersetzt den Satz. Nichts wird hochgeladen oder gespeichert.",
+    "hero_alt": "Ein kleines Einhorn sitzt auf einer Bahnhofsbank, hält einem sprechenden Reisenden ein Handy hin und spitzt aufmerksam die Ohren"
+   },
+   "fr": {
+    "title": "Vous ne reconnaissez pas la langue parlée ? L'iPhone écoute",
+    "desc": "Appuyez sur l'icône oreille dans Gelée Traductrice : l'iPhone identifie la langue parlée et traduit la phrase. Rien n'est envoyé ni conservé.",
+    "hero_alt": "Une petite licorne assise sur un banc de gare tend un téléphone vers un voyageur qui parle, oreilles dressées pour bien écouter"
+   },
+   "pt-BR": {
+    "title": "Não sabe que idioma a pessoa está falando? O iPhone escuta",
+    "desc": "Toque no ícone de orelha na Gelatina Tradutora, peça para a pessoa falar, e o iPhone identifica o idioma e traduz a frase. Nada é enviado ou salvo.",
+    "hero_alt": "Um pequeno unicórnio sentado num banco de estação de trem estende o telefone para um viajante que está falando, com as orelhas atentas para escutar"
+   }
+  }
+ },
+ {
   "slug": "iphone-photo-translation-offline",
   "date": "2026-12-04",
   "run": "官網SEO/部落格/konjac/runs/2026-12-04-iphone-photo-translation-offline",
