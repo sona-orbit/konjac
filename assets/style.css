@@ -527,15 +527,15 @@ details p { color: var(--ink-2); }
 .nd-chips b { font-size: .92rem; } .nd-chips small { font-size: .68rem; opacity: .9; }
 .nd-ok { font-size: .78rem; color: var(--ink-2); }
 .nd-tr { font-size: 1.15rem; font-weight: 600; margin-top: 8px !important; }
-.nd-bar { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 6px; margin-top: 12px; }
+.nd-bar { display: grid; grid-template-columns: 1fr auto 1fr auto; align-items: center; gap: 6px; margin-top: 12px; }
 .nd-lang { display: flex; align-items: center; justify-content: center; gap: 4px; min-height: 40px; padding: 4px 8px; border-radius: 14px;
   background: var(--surface); border: 1.5px solid var(--pro-line); font-size: .85rem; font-weight: 600; min-width: 0; }
 .nd-swap { color: var(--accent); }
-.nd-partner { display: grid; grid-template-columns: 1fr auto; }
+.nd-partner { display: grid; }
 .nd-partner > span { grid-area: 1 / 1; visibility: hidden; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .nd-partner .pn0 { visibility: visible; }
-.nd-ear { grid-column: 2; display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; cursor: pointer;
-  color: var(--accent-ink); background: var(--lavender); }
+.nd-ear { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; cursor: pointer; color: #fff;
+  background: linear-gradient(135deg, #9b5fc0, #6f8fd6); box-shadow: var(--shadow); }
 .sn0:checked ~ .nd-phone .nd-ear { animation: nd-nudge 1.8s ease-in-out infinite; }
 .nd-say { display: none; margin-top: 12px; }
 .nd-say p { margin: 0 0 6px; font-size: .8rem; color: var(--ink-2); }
