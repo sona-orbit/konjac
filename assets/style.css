@@ -374,8 +374,9 @@ details p { color: var(--ink-2); }
   font-size: .98rem; line-height: 1.45; margin-bottom: 10px; }
 .kd-field span, .kd-new span { display: none; }
 .kd-field .kf0, .kd-new .kf4 { display: inline; }
-.kv1:checked ~ .kd-field .kf0, .kv2:checked ~ .kd-field .kf0, .kv3:checked ~ .kd-field .kf0, .kv4:checked ~ .kd-field .kf0 { display: none; }
-.kv1:checked ~ .kd-field .kf1, .kv2:checked ~ .kd-field .kf2, .kv3:checked ~ .kd-field .kf3, .kv4:checked ~ .kd-field .kf4 { display: inline; }
+.kv1:checked ~ .kd-field .kf0, .kv2:checked ~ .kd-field .kf0, .kv3:checked ~ .kd-field .kf0, .kv4:checked ~ .kd-field .kf0, .kv5:checked ~ .kd-field .kf0 { display: none; }
+.kv1:checked ~ .kd-field .kf1, .kv2:checked ~ .kd-field .kf2, .kv3:checked ~ .kd-field .kf3, .kv4:checked ~ .kd-field .kf4, .kv5:checked ~ .kd-field .kf5 { display: inline; }
+.kd-main { font-weight: 600; border-color: var(--pro-line); }
 .kv1:checked ~ .kd-board .kd-new .kf4, .kv2:checked ~ .kd-board .kd-new .kf4, .kv3:checked ~ .kd-board .kd-new .kf4 { display: none; }
 .kv1:checked ~ .kd-board .kd-new .kf1, .kv2:checked ~ .kd-board .kd-new .kf2, .kv3:checked ~ .kd-board .kd-new .kf3 { display: inline; }
 .kd-caret { display: inline-block; width: 2px; height: 1.1em; margin-inline-start: 2px; vertical-align: -.2em; background: var(--accent);
@@ -386,7 +387,7 @@ details p { color: var(--ink-2); }
 .kd-tab { flex: 1; text-align: center; font-size: .78rem; line-height: 1.2; padding: 7px 4px; border-radius: 9px; cursor: pointer; color: var(--ink-2); }
 .kt1:checked ~ .kd-board .kl1, .kt2:checked ~ .kd-board .kl2, .kt3:checked ~ .kd-board .kl3 { background: var(--surface); color: var(--ink); font-weight: 600; box-shadow: 0 1px 2px rgba(0,0,0,.08); }
 .kd-in:focus-visible + .kd-in, .kt1:focus-visible ~ .kd-board .kl1, .kt2:focus-visible ~ .kd-board .kl2, .kt3:focus-visible ~ .kd-board .kl3,
-.kv1:focus-visible ~ .kd-board .kr1, .kv2:focus-visible ~ .kd-board .kr2, .kv3:focus-visible ~ .kd-board .kr3 { outline: 2px solid var(--accent); outline-offset: 2px; }
+.kv1:focus-visible ~ .kd-board .kr1, .kv2:focus-visible ~ .kd-board .kr2, .kv3:focus-visible ~ .kd-board .kr3, .kv5:focus-visible ~ .kd-board .kr5 { outline: 2px solid var(--accent); outline-offset: 2px; }
 .kd-panel { display: none; }
 .kt1:checked ~ .kd-board .kp1, .kt2:checked ~ .kd-board .kp2, .kt3:checked ~ .kd-board .kp3 { display: block; }
 .kd-src, .kd-hint { font-size: .74rem; color: var(--ink-2); margin: 0 0 4px; }
