@@ -168,48 +168,6 @@
   }
  },
  {
-  "slug": "learn-phrases-with-translation-keyboard",
-  "date": "2026-12-03",
-  "run": "官網SEO/部落格/konjac/runs/2026-12-03-learn-phrases-with-translation-keyboard",
-  "langs": {
-   "zh-Hant": {
-    "title": "用翻譯鍵盤背句子：送出的譯文自動存成卡片，每天練一點",
-    "desc": "打開翻譯蒟蒻的「鍵盤句子本」，用翻譯鍵盤送出的譯文會自動存進「我的卡片」的句子本，只存在手機、不算免費卡片張數。再用「練習這組卡片」複習，有熟悉度、每日目標、連續天數和每日提醒。",
-    "hero_alt": "小獨角獸坐在書桌前，一手拿著手機，一手翻著一疊彩色小卡片"
-   },
-   "zh-Hans": {
-    "title": "用翻译键盘背句子：送出的译文自动存成卡片，每天练一点",
-    "desc": "打开翻译蒟蒻的“键盘短语本”，用翻译键盘送出的译文会自动存进“我的卡片”的短语本，只存在手机、不算免费卡片张数。再用“练习这组卡片”复习，有熟悉度、每日目标、连续天数和每日提醒。",
-    "hero_alt": "小独角兽坐在书桌前，一手拿著手机，一手翻著一叠彩色小卡片"
-   },
-   "en": {
-    "title": "Learn Phrases With an iPhone Translation Keyboard",
-    "desc": "Save phrases you use with the Konjac Translate keyboard, then practice them as cards. They stay on your iPhone and don't count toward your free card limit.",
-    "hero_alt": "A little unicorn sits at a desk, holding a phone in one hand and flipping through colorful cards with the other"
-   },
-   "es": {
-    "title": "Aprende frases con el teclado traductor del iPhone",
-    "desc": "Guarda las frases que uses con el teclado de Gelatina Traductora y repásalas como tarjetas. Se quedan en tu iPhone y no cuentan para el límite gratuito.",
-    "hero_alt": "Un pequeño unicornio está sentado ante un escritorio, con un teléfono en una mano y tarjetas de colores en la otra"
-   },
-   "de": {
-    "title": "Mit der iPhone-Übersetzungstastatur Sätze lernen",
-    "desc": "Speichere Sätze, die du mit der Tastatur von Übersetzungsgelee verwendest, und übe sie als Karten. Sie bleiben auf deinem iPhone.",
-    "hero_alt": "Ein kleines Einhorn sitzt am Schreibtisch, hält in einer Hand ein Handy und blättert mit der anderen durch bunte Karten"
-   },
-   "fr": {
-    "title": "Apprendre des phrases avec un clavier de traduction iPhone",
-    "desc": "Enregistrez les phrases utilisées avec le clavier de Gelée Traductrice, puis révisez-les sous forme de cartes. Elles restent sur votre iPhone.",
-    "hero_alt": "Une petite licorne est assise à un bureau, un téléphone dans une main et des cartes colorées dans l’autre"
-   },
-   "pt-BR": {
-    "title": "Aprenda frases com o teclado de tradução do iPhone",
-    "desc": "Salve frases que você usa com o teclado da Gelatina Tradutora e pratique com cartões. Elas ficam no iPhone e não entram no limite de cartões gratuitos.",
-    "hero_alt": "Um pequeno unicórnio sentado à mesa segura um celular com uma mão e folheia cartões coloridos com a outra"
-   }
-  }
- },
- {
   "slug": "zhuyin-english-word-lookup-keyboard",
   "date": "2026-12-03",
   "run": "官網SEO/部落格/konjac/runs/2026-12-03-zhuyin-english-word-lookup-keyboard",
@@ -252,48 +210,6 @@
   }
  },
  {
-  "slug": "translation-keyboard-privacy",
-  "date": "2026-12-03",
-  "run": "官網SEO/部落格/konjac/runs/2026-12-03-translation-keyboard-privacy",
-  "langs": {
-   "zh-Hant": {
-    "title": "翻譯鍵盤會偷看我打的字嗎？翻譯蒟蒻鍵盤讀什麼、送到哪裡",
-    "desc": "裝第三方翻譯鍵盤前，最常被問的是「它會不會把我打的字傳出去」。翻譯蒟蒻鍵盤的翻譯在 iPhone 上用 Apple 的翻譯完成，不上傳；AI 說法用 Apple 的裝置端模型，只有你自己填了 AI 金鑰時，才會送到你指定的服務。也說明「鍵盤句子本」存什麼、存在哪裡。",
-    "hero_alt": "小獨角獸抱著一支手機，手機外面罩著一個透明的泡泡，泡泡裡的字留在手機上"
-   },
-   "zh-Hans": {
-    "title": "翻译键盘会偷看我打的字吗？翻译蒟蒻键盘读什么、送到哪里",
-    "desc": "装第三方翻译键盘前，最常被问的是“它会不会把我打的字传出去”。翻译蒟蒻键盘的翻译在 iPhone 上用 Apple 的翻译完成，不上传；AI 说法用 Apple 的装置端模型，只有你自己填了 AI 密钥时，才会送到你指定的服务。也说明“键盘短语本”存什么、存在哪里。",
-    "hero_alt": "小独角兽抱着一支手机，手机外面罩着一个透明的泡泡，泡泡里的字留在手机上"
-   },
-   "en": {
-    "title": "Does a Translation Keyboard Read What I Type? Privacy Guide",
-    "desc": "What does the Konjac Translate keyboard read? Learn what stays on your iPhone, when text goes to an AI service, and how the Keyboard phrasebook works.",
-    "hero_alt": "A little unicorn holds a phone inside a clear bubble, with the text staying on the phone"
-   },
-   "es": {
-    "title": "¿El teclado de traducción lee lo que escribo? Privacidad",
-    "desc": "¿Qué lee el teclado de Gelatina Traductora? Descubre qué se queda en tu iPhone, cuándo se envía texto a una IA y cómo funciona el libro de frases.",
-    "hero_alt": "Un pequeño unicornio sostiene un teléfono dentro de una burbuja transparente, y el texto permanece en el teléfono"
-   },
-   "de": {
-    "title": "Liest eine Übersetzungstastatur mit? Datenschutz erklärt",
-    "desc": "Was liest die Tastatur von Übersetzungsgelee? Erfahre, was auf deinem iPhone bleibt, wann Text an einen KI-Dienst geht und wie die Phrasensammlung funktioniert.",
-    "hero_alt": "Ein kleines Einhorn hält ein iPhone in einer durchsichtigen Blase; der Text bleibt auf dem Gerät"
-   },
-   "fr": {
-    "title": "Un clavier de traduction lit-il ce que je tape ? Vie privée",
-    "desc": "Que lit le clavier de Gelée Traductrice ? Découvrez ce qui reste sur votre iPhone, quand le texte part vers un service d’IA et comment fonctionnent les fiches.",
-    "hero_alt": "Une petite licorne tient un téléphone dans une bulle transparente, et le texte reste sur le téléphone"
-   },
-   "pt-BR": {
-    "title": "Teclado de tradução lê o que eu digito? Guia de privacidade",
-    "desc": "O que o teclado da Gelatina Tradutora lê? Saiba o que fica no iPhone, quando um serviço de IA recebe texto e como funcionam as frases salvas.",
-    "hero_alt": "Um pequeno unicórnio segura um celular dentro de uma bolha transparente, e o texto permanece no aparelho"
-   }
-  }
- },
- {
   "slug": "keyboard-full-access",
   "date": "2026-12-03",
   "run": "官網SEO/部落格/konjac/runs/2026-12-03-keyboard-full-access",
@@ -332,6 +248,90 @@
     "title": "O teclado da Gelatina Tradutora precisa de Acesso Total?",
     "desc": "Saiba por que o teclado da Gelatina Tradutora pode precisar de Acesso Total no iPhone, o que essa permissão faz e como ativá-la ou desativá-la.",
     "hero_alt": "Um pequeno unicórnio está ao lado de um grande interruptor, decidindo entre uma porta fechada e uma aberta"
+   }
+  }
+ },
+ {
+  "slug": "learn-phrases-with-translation-keyboard",
+  "date": "2026-12-03",
+  "run": "官網SEO/部落格/konjac/runs/2026-12-03-learn-phrases-with-translation-keyboard",
+  "langs": {
+   "zh-Hant": {
+    "title": "用翻譯鍵盤背句子：送出的譯文自動存成卡片，每天練一點",
+    "desc": "打開翻譯蒟蒻的「鍵盤句子本」，用翻譯鍵盤送出的譯文會自動存進「我的卡片」的句子本，只存在手機、不算免費卡片張數。再用「練習這組卡片」複習，有熟悉度、每日目標、連續天數和每日提醒。",
+    "hero_alt": "小獨角獸坐在書桌前，一手拿著手機，一手翻著一疊彩色小卡片"
+   },
+   "zh-Hans": {
+    "title": "用翻译键盘背句子：送出的译文自动存成卡片，每天练一点",
+    "desc": "打开翻译蒟蒻的“键盘短语本”，用翻译键盘送出的译文会自动存进“我的卡片”的短语本，只存在手机、不算免费卡片张数。再用“练习这组卡片”复习，有熟悉度、每日目标、连续天数和每日提醒。",
+    "hero_alt": "小独角兽坐在书桌前，一手拿著手机，一手翻著一叠彩色小卡片"
+   },
+   "en": {
+    "title": "Learn Phrases With an iPhone Translation Keyboard",
+    "desc": "Save phrases you use with the Konjac Translate keyboard, then practice them as cards. They stay on your iPhone and don't count toward your free card limit.",
+    "hero_alt": "A little unicorn sits at a desk, holding a phone in one hand and flipping through colorful cards with the other"
+   },
+   "es": {
+    "title": "Aprende frases con el teclado traductor del iPhone",
+    "desc": "Guarda las frases que uses con el teclado de Gelatina Traductora y repásalas como tarjetas. Se quedan en tu iPhone y no cuentan para el límite gratuito.",
+    "hero_alt": "Un pequeño unicornio está sentado ante un escritorio, con un teléfono en una mano y tarjetas de colores en la otra"
+   },
+   "de": {
+    "title": "Mit der iPhone-Übersetzungstastatur Sätze lernen",
+    "desc": "Speichere Sätze, die du mit der Tastatur von Übersetzungsgelee verwendest, und übe sie als Karten. Sie bleiben auf deinem iPhone.",
+    "hero_alt": "Ein kleines Einhorn sitzt am Schreibtisch, hält in einer Hand ein Handy und blättert mit der anderen durch bunte Karten"
+   },
+   "fr": {
+    "title": "Apprendre des phrases avec un clavier de traduction iPhone",
+    "desc": "Enregistrez les phrases utilisées avec le clavier de Gelée Traductrice, puis révisez-les sous forme de cartes. Elles restent sur votre iPhone.",
+    "hero_alt": "Une petite licorne est assise à un bureau, un téléphone dans une main et des cartes colorées dans l’autre"
+   },
+   "pt-BR": {
+    "title": "Aprenda frases com o teclado de tradução do iPhone",
+    "desc": "Salve frases que você usa com o teclado da Gelatina Tradutora e pratique com cartões. Elas ficam no iPhone e não entram no limite de cartões gratuitos.",
+    "hero_alt": "Um pequeno unicórnio sentado à mesa segura um celular com uma mão e folheia cartões coloridos com a outra"
+   }
+  }
+ },
+ {
+  "slug": "translation-keyboard-privacy",
+  "date": "2026-12-03",
+  "run": "官網SEO/部落格/konjac/runs/2026-12-03-translation-keyboard-privacy",
+  "langs": {
+   "zh-Hant": {
+    "title": "翻譯鍵盤會偷看我打的字嗎？翻譯蒟蒻鍵盤讀什麼、送到哪裡",
+    "desc": "裝第三方翻譯鍵盤前，最常被問的是「它會不會把我打的字傳出去」。翻譯蒟蒻鍵盤的翻譯在 iPhone 上用 Apple 的翻譯完成，不上傳；AI 說法用 Apple 的裝置端模型，只有你自己填了 AI 金鑰時，才會送到你指定的服務。也說明「鍵盤句子本」存什麼、存在哪裡。",
+    "hero_alt": "小獨角獸抱著一支手機，手機外面罩著一個透明的泡泡，泡泡裡的字留在手機上"
+   },
+   "zh-Hans": {
+    "title": "翻译键盘会偷看我打的字吗？翻译蒟蒻键盘读什么、送到哪里",
+    "desc": "装第三方翻译键盘前，最常被问的是“它会不会把我打的字传出去”。翻译蒟蒻键盘的翻译在 iPhone 上用 Apple 的翻译完成，不上传；AI 说法用 Apple 的装置端模型，只有你自己填了 AI 密钥时，才会送到你指定的服务。也说明“键盘短语本”存什么、存在哪里。",
+    "hero_alt": "小独角兽抱着一支手机，手机外面罩着一个透明的泡泡，泡泡里的字留在手机上"
+   },
+   "en": {
+    "title": "Does a Translation Keyboard Read What I Type? Privacy Guide",
+    "desc": "What does the Konjac Translate keyboard read? Learn what stays on your iPhone, when text goes to an AI service, and how the Keyboard phrasebook works.",
+    "hero_alt": "A little unicorn holds a phone inside a clear bubble, with the text staying on the phone"
+   },
+   "es": {
+    "title": "¿El teclado de traducción lee lo que escribo? Privacidad",
+    "desc": "¿Qué lee el teclado de Gelatina Traductora? Descubre qué se queda en tu iPhone, cuándo se envía texto a una IA y cómo funciona el libro de frases.",
+    "hero_alt": "Un pequeño unicornio sostiene un teléfono dentro de una burbuja transparente, y el texto permanece en el teléfono"
+   },
+   "de": {
+    "title": "Liest eine Übersetzungstastatur mit? Datenschutz erklärt",
+    "desc": "Was liest die Tastatur von Übersetzungsgelee? Erfahre, was auf deinem iPhone bleibt, wann Text an einen KI-Dienst geht und wie die Phrasensammlung funktioniert.",
+    "hero_alt": "Ein kleines Einhorn hält ein iPhone in einer durchsichtigen Blase; der Text bleibt auf dem Gerät"
+   },
+   "fr": {
+    "title": "Un clavier de traduction lit-il ce que je tape ? Vie privée",
+    "desc": "Que lit le clavier de Gelée Traductrice ? Découvrez ce qui reste sur votre iPhone, quand le texte part vers un service d’IA et comment fonctionnent les fiches.",
+    "hero_alt": "Une petite licorne tient un téléphone dans une bulle transparente, et le texte reste sur le téléphone"
+   },
+   "pt-BR": {
+    "title": "Teclado de tradução lê o que eu digito? Guia de privacidade",
+    "desc": "O que o teclado da Gelatina Tradutora lê? Saiba o que fica no iPhone, quando um serviço de IA recebe texto e como funcionam as frases salvas.",
+    "hero_alt": "Um pequeno unicórnio segura um celular dentro de uma bolha transparente, e o texto permanece no aparelho"
    }
   }
  },
@@ -384,12 +384,12 @@
   "langs": {
    "zh-Hant": {
     "title": "用母語寫一段，直接用對方的語言回覆：iPhone 翻譯鍵盤怎麼用",
-    "desc": "回外國朋友或客戶的訊息時，先用自己的語言把想說的話打出來，切到翻譯鍵盤就翻好，按「取代」就換成對方的語言送出；想換語氣還有 AI 的口語、禮貌、簡短說法。大多數 App 的輸入框都能用，附設定步驟與隱私說明。",
+    "desc": "回外國朋友或客戶的訊息時，先用自己的語言把想說的話打出來，切到翻譯鍵盤就翻好，點一下譯文就換成對方的語言送出；想換語氣還有 AI 的口語、禮貌、簡短說法。大多數 App 的輸入框都能用，附設定步驟與隱私說明。",
     "hero_alt": "小獨角獸拿著手機坐在咖啡廳，手機下半部是鍵盤，上方的聊天泡泡正在換成另一種語言"
    },
    "zh-Hans": {
     "title": "用母语写一段，直接用对方的语言回复：iPhone 翻译键盘怎么用",
-    "desc": "回外国朋友或客户的消息时，先用自己的语言把想说的话打出来，切到翻译键盘就翻好，按“取代”就换成对方的语言送出；想换语气还有 AI 的口语、礼貌、简短说法。大多数 App 的输入框都能用，附设置步骤与隐私说明。",
+    "desc": "回外国朋友或客户的消息时，先用自己的语言把想说的话打出来，切到翻译键盘就翻好，点一下译文就换成对方的语言送出；想换语气还有 AI 的口语、礼貌、简短说法。大多数 App 的输入框都能用，附设置步骤与隐私说明。",
     "hero_alt": "小独角兽拿著手机坐在咖啡厅，手机下半部是键盘，上方的聊天泡泡正在换成另一种语言"
    },
    "en": {
